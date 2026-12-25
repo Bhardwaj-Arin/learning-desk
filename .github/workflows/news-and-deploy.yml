@@ -1,0 +1,92 @@
+name: Daily news and publish site
+
+on:
+  schedule:
+    - cron: '17 3 * * *'  # 08:47 IST, every day
+  workflow_dispatch:
+    inputs:
+      refresh_news:
+        description: 'Fetch fresh RSS items before publishing'
+        required: true
+        default: true
+        type: boolean
+  push:
+    branches: [main]
+    paths:
+      - '*.html'
+      - 'assets/**'
+      - 'data/**'
+      - 'scripts/**'
+      - '.nojekyll'
+      - '.github/workflows/news-and-deploy.yml'
+
+# Serialize automated repository writes (shared with weekly link report).
+# GitHub may replace an older pending run; it never interrupts a running one here.
+concurrency:
+  group: learning-desk-maintenance
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - name: Check out latest main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Validate current content
+        run: python3 scripts/validate_data.py
+
+      - name: Refresh RSS news
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_news)
+        run: python3 scripts/update_news.py
+
+      - name: Validate refreshed content
+        run: python3 scripts/validate_data.py
+
+      - name: Commit news changes
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_news)
+        run: |
+          bash scripts/commit_generated.sh data/news.json "chore: refresh AI and data news"
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      # Copy files, rather than running a build system. Only the public site is uploaded.
+      - name: Stage static website
+        run: |
+          mkdir -p _site
+          cp *.html _site/
+          touch _site/.nojekyll
+          cp -R assets data _site/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
