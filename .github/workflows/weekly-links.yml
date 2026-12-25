@@ -1,0 +1,42 @@
+name: Weekly link report
+
+on:
+  schedule:
+    - cron: '23 4 * * 0'  # Sunday 09:53 IST
+  workflow_dispatch:
+
+concurrency:
+  group: learning-desk-maintenance
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out latest main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Validate JSON
+        run: python3 scripts/validate_data.py
+
+      - name: Check all links in content data
+        run: python3 scripts/check_links.py
+
+      - name: Commit the report
+        run: |
+          bash scripts/commit_generated.sh reports/link-report.md "chore: update weekly link report"
+
+      - name: Upload the report for convenience
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-link-report
+          path: reports/link-report.md
+          retention-days: 7
