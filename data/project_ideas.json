@@ -1,0 +1,2161 @@
+[
+  {
+    "id": "idea-game-retention",
+    "title": "Mobile-game retention diagnostic",
+    "url": null,
+    "topic": [
+      "Retention",
+      "SQL",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Generate synthetic install and session events and investigate where post-install engagement drops.",
+    "why_it_matters": "Directly relevant to game product analytics and a strong extension of your A/B testing portfolio.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "SQL",
+      "pandas"
+    ],
+    "deliverable": "A notebook, SQL queries and a one-page recommendation.",
+    "success_criteria": "Use mature cohorts and correct D1/D7 denominators; identify one actionable segment.",
+    "steps": [
+      "Generate user_id, registration date, platform and session events.",
+      "Build D1, D7 and D30 cohorts with maturity checks.",
+      "Compare retention by acquisition channel.",
+      "Propose a targeted experiment and its guardrails."
+    ]
+  },
+  {
+    "id": "idea-economy",
+    "title": "Virtual economy health monitor",
+    "url": null,
+    "topic": [
+      "Game Economy",
+      "Dashboards",
+      "Anomaly Detection"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Simulate currency earn/spend events, purchases and inventory balances to monitor economy inflation.",
+    "why_it_matters": "Shows you can translate business questions into trustworthy product telemetry.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "SQL",
+      "Python",
+      "Dashboard"
+    ],
+    "deliverable": "An economy dashboard and anomaly alert specification.",
+    "success_criteria": "Reconcile opening balance + sources − sinks = ending balance; investigate an injected anomaly.",
+    "steps": [
+      "Create fictional wallet events and sink/source categories.",
+      "Validate deduplication and transaction signs.",
+      "Chart balance percentiles, sources-to-sinks ratio and spender segments.",
+      "Inject an anomaly, detect it and suggest a response."
+    ]
+  },
+  {
+    "id": "idea-forecast",
+    "title": "Player demand forecasting",
+    "url": null,
+    "topic": [
+      "Time Series",
+      "Forecasting"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Forecast daily active users from synthetic seasonality, events and release calendars.",
+    "why_it_matters": "Forecasting supports live-operations planning and connects your maths training to product work.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "statsmodels",
+      "pandas"
+    ],
+    "deliverable": "Backtest report with forecast intervals and error metrics.",
+    "success_criteria": "Beat or honestly compare a seasonal-naive baseline on a chronological holdout.",
+    "steps": [
+      "Generate a daily series with weekly seasonality and events.",
+      "Build seasonal-naive and classical time-series models.",
+      "Use rolling-origin evaluation with MAE and uncertainty intervals.",
+      "Explain which shifts a model cannot predict."
+    ]
+  },
+  {
+    "id": "idea-rag-eval",
+    "title": "Evidence-first research assistant",
+    "url": null,
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Evaluation"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Build a small retrieval assistant around public or your own non-sensitive text and evaluate grounded answers.",
+    "why_it_matters": "Demonstrates practical generative-AI engineering without depending on proprietary internship data.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Embeddings",
+      "Retrieval evaluation"
+    ],
+    "deliverable": "A reproducible benchmark, error analysis and retrieval demo.",
+    "success_criteria": "Measure retrieval recall@k and grounded-answer accuracy on at least 20 labeled questions.",
+    "steps": [
+      "Create a permitted document corpus and question set.",
+      "Index text chunks and build simple lexical or vector retrieval.",
+      "Generate evidence-linked answers and allow abstention.",
+      "Compare retrieval variants and classify failure modes."
+    ]
+  },
+  {
+    "id": "idea-player-telemetry-cleaning",
+    "title": "Game Telemetry Data Cleaning Pipeline",
+    "url": null,
+    "topic": [
+      "Python",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate 50,000 synthetic game events containing event IDs, player IDs, timestamps, event names, platforms and intentionally introduced data-quality problems.",
+    "why_it_matters": "Incorrect telemetry can invalidate engagement metrics and downstream analyses.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy"
+    ],
+    "deliverable": "A reusable data-cleaning script, cleaned CSV file and before-and-after data-quality report.",
+    "success_criteria": "Known injected errors are detected, duplicate removal rules are documented, timestamps are standardized and changes in record counts are reconciled.",
+    "steps": [
+      "Generate clean synthetic event records using a fixed random seed.",
+      "Inject duplicates, invalid timestamps, missing IDs and inconsistent categories.",
+      "Implement validation and cleaning functions using pandas.",
+      "Export cleaned records and summarize all corrections and unresolved issues."
+    ]
+  },
+  {
+    "id": "idea-player-engagement-dashboard",
+    "title": "Player Engagement Analysis Dashboard",
+    "url": null,
+    "topic": [
+      "Python",
+      "Pandas",
+      "NumPy"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate 90 days of synthetic player-session records and player profiles with installation dates, countries and device platforms.",
+    "why_it_matters": "Builds experience translating raw behavioural records into product engagement metrics.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Plotly",
+      "Streamlit"
+    ],
+    "deliverable": "An interactive dashboard showing DAU, WAU, MAU, session frequency, session duration and engagement trends.",
+    "success_criteria": "Active-user metrics count distinct users in their respective time windows, segment filters recalculate correctly and results match manual checks.",
+    "steps": [
+      "Generate player profiles and timestamped session records.",
+      "Join sessions to player attributes and validate join cardinality.",
+      "Aggregate engagement metrics at daily and rolling-window levels.",
+      "Build interactive charts, segment filters and a written explanation of metric definitions."
+    ]
+  },
+  {
+    "id": "idea-game-economy-analysis",
+    "title": "Virtual Currency Economy Health Analysis",
+    "url": null,
+    "topic": [
+      "Python",
+      "Pandas",
+      "NumPy"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Create synthetic virtual-currency ledger entries with player IDs, transaction dates, currencies, transaction categories and signed currency amounts.",
+    "why_it_matters": "Currency creation, spending and accumulation can affect game progression and economy balance.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Matplotlib"
+    ],
+    "deliverable": "A notebook containing currency sources and sinks, player-balance distributions, reconciliation checks and economy-monitoring charts.",
+    "success_criteria": "Opening balances plus net transactions reconcile to closing balances, currencies remain separate and unusual transactions are flagged rather than silently removed.",
+    "steps": [
+      "Simulate currency earnings, purchases, rewards and spending.",
+      "Clean the transaction ledger and establish consistent amount signs.",
+      "Calculate daily sources, sinks, net issuance and cumulative player balances.",
+      "Identify imbalances and propose monitoring thresholds for further investigation."
+    ]
+  },
+  {
+    "id": "idea-online-retail-rfm",
+    "title": "Customer Segmentation Using RFM Analysis",
+    "url": null,
+    "topic": [
+      "Python",
+      "Pandas"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: UCI Online Retail dataset, or synthetic order-level records containing customer IDs, invoice numbers, product quantities, prices and dates.",
+    "why_it_matters": "Segmentation helps identify high-value, recently active and potentially disengaged customers.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Seaborn"
+    ],
+    "deliverable": "A customer segmentation notebook, segment-level KPI table and recommended actions for each group.",
+    "success_criteria": "Recency uses a fixed reference date, frequency counts distinct orders and monetary value handles returns according to a documented policy.",
+    "steps": [
+      "Inspect the transaction dataset and identify cancellations, returns and missing customer identifiers.",
+      "Calculate recency, frequency and monetary value for each customer.",
+      "Create interpretable scores and define customer segments.",
+      "Compare segment sizes, spending patterns and proposed engagement strategies."
+    ]
+  },
+  {
+    "id": "idea-support-feedback-analysis",
+    "title": "Game Support Ticket Analytics",
+    "url": null,
+    "topic": [
+      "Python",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate 5,000 synthetic support tickets containing issue type, creation time, resolution time, platform, status and satisfaction score.",
+    "why_it_matters": "Support data can reveal recurring product problems and areas where the player experience needs improvement.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Matplotlib"
+    ],
+    "deliverable": "A support-performance report showing common issues, response times, resolution times, open-ticket volume and satisfaction trends.",
+    "success_criteria": "Unresolved tickets are handled separately, invalid durations are flagged and category-level totals reconcile to the source records.",
+    "steps": [
+      "Generate and inspect the synthetic support-ticket dataset.",
+      "Parse timestamps and validate the event sequence for each ticket.",
+      "Calculate ticket volumes, resolution-time percentiles and satisfaction summaries.",
+      "Identify high-volume or slowly resolved issue categories and recommend investigations."
+    ]
+  },
+  {
+    "id": "idea-tutorial-ab-experiment",
+    "title": "Game Tutorial A/B Test Analysis",
+    "url": null,
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Simulate 20,000 randomly assigned players with experiment group, tutorial completion, installation date and day-7 return indicators.",
+    "why_it_matters": "Practises experiment analysis for evaluating product feature changes.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "SciPy",
+      "statsmodels"
+    ],
+    "deliverable": "A complete experiment report containing hypotheses, sample-size planning, validity checks, lift, confidence intervals and a decision recommendation.",
+    "success_criteria": "Group assignment is checked, the primary outcome is predefined, absolute and relative effects are distinguished and practical significance is discussed.",
+    "steps": [
+      "Choose a primary metric, minimum detectable effect, significance level and statistical power.",
+      "Generate randomized experiment data with a known treatment effect.",
+      "Check assignment proportions and calculate conversion or retention rates.",
+      "Perform an appropriate proportions test and calculate confidence intervals.",
+      "Interpret the estimated effect alongside uncertainty and guardrail metrics."
+    ]
+  },
+  {
+    "id": "idea-bootstrap-revenue-uncertainty",
+    "title": "Bootstrap Confidence Intervals for Player Revenue",
+    "url": null,
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Simulate player-level revenue with many zero-spending players and a smaller group whose positive spending follows a right-skewed distribution.",
+    "why_it_matters": "Game revenue distributions can be highly skewed, making uncertainty estimation important when comparing monetization metrics.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "SciPy",
+      "Matplotlib"
+    ],
+    "deliverable": "A simulation notebook comparing bootstrap and normal-approximation confidence intervals for mean revenue per player.",
+    "success_criteria": "Resampling occurs at the player level, zero spenders remain included and interval coverage is assessed across repeated simulated samples.",
+    "steps": [
+      "Construct a synthetic revenue population with known distribution parameters.",
+      "Draw independent samples of different sizes.",
+      "Calculate bootstrap confidence intervals by resampling players with replacement.",
+      "Compare interval widths and empirical coverage against an analytical benchmark or normal approximation."
+    ]
+  },
+  {
+    "id": "idea-probability-distribution-simulator",
+    "title": "Interactive Probability Distribution Simulator",
+    "url": null,
+    "topic": [
+      "Statistics",
+      "Probability",
+      "NumPy"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate samples from Bernoulli, binomial, Poisson, normal and exponential distributions using NumPy and SciPy.",
+    "why_it_matters": "Builds practical intuition about probability models that frequently appear in statistical analysis.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Streamlit"
+    ],
+    "deliverable": "An interactive simulator comparing theoretical probability distributions with empirical samples.",
+    "success_criteria": "Distribution parameters are validated, discrete probabilities and continuous densities are distinguished and simulated moments approach theoretical moments as sample size increases.",
+    "steps": [
+      "Implement sampling for five probability distributions.",
+      "Calculate their theoretical means, variances and probabilities or densities.",
+      "Compare theoretical curves with empirical frequencies or normalized histograms.",
+      "Add controls for sample size, distribution parameters and random seed."
+    ]
+  },
+  {
+    "id": "idea-bayesian-conversion-monitor",
+    "title": "Bayesian Conversion Rate Estimator",
+    "url": null,
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate sequential player-conversion observations for several synthetic onboarding variants.",
+    "why_it_matters": "Develops intuition for updating uncertain conversion-rate estimates as new observations arrive.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "Matplotlib"
+    ],
+    "deliverable": "A notebook that updates beta-distribution posteriors, plots credible intervals and estimates the probability that one variant has a higher conversion rate.",
+    "success_criteria": "Posterior parameters update correctly after successes and failures, prior sensitivity is documented and credible intervals are distinguished from frequentist confidence intervals.",
+    "steps": [
+      "Define beta priors for each variant's conversion probability.",
+      "Simulate binary conversion data in successive batches.",
+      "Update posterior parameters using observed successes and failures.",
+      "Sample posterior distributions and compare the conversion probabilities.",
+      "Investigate the sensitivity of conclusions to alternative reasonable priors."
+    ]
+  },
+  {
+    "id": "idea-hypothesis-testing-error-lab",
+    "title": "False Positives, Statistical Power and Multiple Testing Lab",
+    "url": null,
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate thousands of simulated two-group experiments under both zero-effect and nonzero-effect scenarios.",
+    "why_it_matters": "Demonstrates how repeated testing, sample size and multiple comparisons affect experimental conclusions.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "statsmodels",
+      "Matplotlib"
+    ],
+    "deliverable": "A simulation report containing empirical false-positive rates, power curves and comparisons of corrected and uncorrected testing procedures.",
+    "success_criteria": "Experiments are independently simulated, fixed-horizon tests approximately match their nominal error rates under valid assumptions and the impact of multiple comparisons is quantified.",
+    "steps": [
+      "Simulate experiments where the treatment effect is zero.",
+      "Repeat testing across several sample sizes and genuine effect sizes.",
+      "Calculate empirical Type I error and statistical power.",
+      "Compare uncorrected multiple testing with Bonferroni and Benjamini-Hochberg corrections.",
+      "Simulate repeated interim checks to demonstrate the consequences of naive optional stopping."
+    ]
+  },
+  {
+    "id": "idea-sql-player-retention-cohorts",
+    "title": "Player Retention and Cohort Analysis",
+    "url": null,
+    "topic": [
+      "SQL"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Create synthetic players and sessions tables with staggered installation dates and varying probabilities of returning after installation.",
+    "why_it_matters": "Retention is a fundamental measurement of continued product engagement.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "SQL",
+      "DuckDB",
+      "Python"
+    ],
+    "deliverable": "SQL scripts producing D1, D7 and D30 retention rates, cohort sizes and a daily retention matrix.",
+    "success_criteria": "Each player is counted once per cohort-day, the denominator is the original eligible cohort size and immature observations are represented as missing rather than zero.",
+    "steps": [
+      "Create tables for installations and session activity.",
+      "Assign players to their installation-date cohorts.",
+      "Calculate days since installation for each distinct player activity date.",
+      "Generate cohort-level retention numerators and eligible denominators.",
+      "Validate boundary dates and visualize the resulting cohort matrix."
+    ]
+  },
+  {
+    "id": "idea-sql-onboarding-funnel",
+    "title": "Game Onboarding Funnel Analysis",
+    "url": null,
+    "topic": [
+      "SQL"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate synthetic events representing installation, game launch, tutorial start, tutorial completion and first match completion.",
+    "why_it_matters": "Identifies onboarding steps where players stop progressing and helps prioritize product improvements.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "SQL",
+      "DuckDB",
+      "PostgreSQL"
+    ],
+    "deliverable": "A timestamp-aware funnel report showing step counts, conversion rates, drop-off percentages and platform segmentation.",
+    "success_criteria": "Qualifying events follow the required sequence within a defined observation window and users cannot contribute more than once to each funnel stage.",
+    "steps": [
+      "Generate event sequences including repeated, missing and out-of-order events.",
+      "Identify each player's first qualifying installation event.",
+      "Create CTEs for sequentially completed funnel stages.",
+      "Calculate overall and step-to-step conversion percentages.",
+      "Compare drop-off rates across devices and acquisition channels."
+    ]
+  },
+  {
+    "id": "idea-sql-monetization-kpi",
+    "title": "Game Monetization KPI Reporting System",
+    "url": null,
+    "topic": [
+      "SQL"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate synthetic player profiles, daily activity and purchase tables containing successful charges, refunds and different acquisition channels.",
+    "why_it_matters": "Accurate revenue and spender metrics are necessary for monitoring game monetization.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "SQL",
+      "PostgreSQL",
+      "DuckDB"
+    ],
+    "deliverable": "Daily and weekly SQL reporting views for revenue, active users, paying users, payer conversion, ARPU and ARPPU.",
+    "success_criteria": "Refund and payer-eligibility policies are documented, zero-spending players are included where appropriate, and revenue is reconciled without duplicated transactions.",
+    "steps": [
+      "Define each metric, its population and its reporting period.",
+      "Validate unique purchase IDs and transaction status values.",
+      "Aggregate purchases and activity independently before joining their summaries.",
+      "Calculate monetization KPIs and handle zero denominators.",
+      "Create reusable reporting views with platform and channel breakdowns."
+    ]
+  },
+  {
+    "id": "idea-sql-liveops-anomaly-monitor",
+    "title": "LiveOps KPI Anomaly Detection Using SQL",
+    "url": null,
+    "topic": [
+      "SQL"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Simulate 180 days of game engagement, purchase, crash and advertisement metrics with weekday seasonality, missing records and injected anomalies.",
+    "why_it_matters": "Helps discover unexpected performance changes that may require investigation by product or engineering teams.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "SQL",
+      "DuckDB",
+      "PostgreSQL",
+      "Python"
+    ],
+    "deliverable": "A SQL-based monitoring report containing baseline values, current metrics, anomaly flags and investigation priorities.",
+    "success_criteria": "Historical baselines exclude the current observation, missing data is differentiated from zero activity and injected anomalies are evaluated using precision and recall.",
+    "steps": [
+      "Generate time-series KPI data with labelled abnormal periods.",
+      "Create a complete date spine and identify missing observations.",
+      "Calculate rolling historical averages and dispersion measures using window functions.",
+      "Flag unusually large deviations while accounting for recurring weekday patterns.",
+      "Evaluate detected anomalies and produce an investigation report."
+    ]
+  },
+  {
+    "id": "idea-sql-customer-lifecycle",
+    "title": "Player Lifecycle and Reactivation Analysis",
+    "url": null,
+    "topic": [
+      "SQL"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Dataset suggestion: Generate six months of synthetic player-day activity with new installations, ongoing engagement, inactivity and returning players.",
+    "why_it_matters": "Separates genuine new-user growth from reactivation and changes in existing-player engagement.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "SQL",
+      "DuckDB",
+      "PostgreSQL"
+    ],
+    "deliverable": "A lifecycle reporting model showing new, continuing, inactive and reactivated players, with weekly transitions between states.",
+    "success_criteria": "Lifecycle definitions are mutually exclusive at the selected reporting grain, transitions reconcile to player totals and the inactivity threshold is explicitly documented.",
+    "steps": [
+      "Construct player registration and daily activity tables.",
+      "Deduplicate activity to one record per player per day.",
+      "Use LAG and date differences to calculate gaps between visits.",
+      "Define player lifecycle states using a consistent inactivity threshold.",
+      "Aggregate weekly state transitions and analyse reactivation patterns."
+    ]
+  },
+  {
+    "id": "ml-idea-house-price-prediction",
+    "title": "House Price Prediction with Feature Engineering",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Build a regression model using the California Housing or Ames Housing dataset. Compare basic features with engineered features.",
+    "why_it_matters": "Demonstrates the complete regression workflow used in pricing, demand estimation and business forecasting.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib"
+    ],
+    "deliverable": "A regression notebook with exploratory analysis, preprocessing pipeline, model comparison and predicted versus actual price visualizations.",
+    "success_criteria": "Compare MAE and RMSE against a median-price baseline using unseen test data and explain the largest prediction errors.",
+    "steps": [
+      "Load and explore the dataset.",
+      "Identify missing values and relevant numerical or categorical variables.",
+      "Create appropriate ratio and interaction features.",
+      "Build a preprocessing pipeline.",
+      "Compare linear regression, Ridge and random forest regression.",
+      "Evaluate the selected model on unseen data.",
+      "Explain feature importance and model limitations."
+    ]
+  },
+  {
+    "id": "ml-idea-telecom-churn",
+    "title": "Customer Churn Prediction System",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Predict customer churn using the IBM Telco Customer Churn sample dataset, including subscription characteristics and customer information.",
+    "why_it_matters": "Churn prediction is directly relevant to customer retention, subscription products and game analytics.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Seaborn",
+      "Streamlit"
+    ],
+    "deliverable": "An interactive dashboard displaying predicted churn risks, model evaluation and customer characteristics associated with churn.",
+    "success_criteria": "Outperform a simple majority-class baseline and report precision, recall, PR-AUC and ROC-AUC with an explanation of the selected decision threshold.",
+    "steps": [
+      "Explore churn rates across customer categories.",
+      "Identify features that would be available before churn occurs.",
+      "Create training and test subsets.",
+      "Train logistic regression and random forest classifiers.",
+      "Compare classification metrics and probability calibration.",
+      "Select a decision threshold based on an assumed business intervention capacity.",
+      "Build a dashboard and document limitations."
+    ]
+  },
+  {
+    "id": "ml-idea-game-player-churn",
+    "title": "Mobile Game Player Churn Early Warning System",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Python",
+      "Pandas"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Generate synthetic mobile game telemetry containing player sessions, progression, purchases, login dates and inactivity periods. Predict future player churn.",
+    "why_it_matters": "Connects machine learning directly with mobile game product analytics and retention decisions.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "XGBoost",
+      "Streamlit"
+    ],
+    "deliverable": "A reproducible player churn notebook and interactive dashboard showing risk segments, model performance and potential retention opportunities.",
+    "success_criteria": "Use chronological evaluation with a clearly defined churn label, prevent leakage and demonstrate improvement over a recency-only baseline.",
+    "steps": [
+      "Generate player-level and event-level synthetic data.",
+      "Define an observation window and separate future churn outcome window.",
+      "Calculate features such as session frequency, days since last login and progression speed.",
+      "Split players using appropriate chronological boundaries.",
+      "Train logistic regression, random forest and gradient boosting models.",
+      "Evaluate PR-AUC, recall and precision among the highest-risk players.",
+      "Create a player risk dashboard using synthetic identifiers.",
+      "Propose retention experiments without assuming the model proves causation."
+    ]
+  },
+  {
+    "id": "ml-idea-customer-segmentation",
+    "title": "Customer Segmentation Using RFM and Clustering",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Use the UCI Online Retail dataset to segment customers based on recency, frequency and monetary value.",
+    "why_it_matters": "Develops practical unsupervised learning skills for understanding different types of customers.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Seaborn",
+      "Plotly"
+    ],
+    "deliverable": "A customer segmentation notebook with cluster profiles, RFM visualizations and segment-specific recommendations.",
+    "success_criteria": "Produce interpretable clusters and evaluate separation, stability and practical differences between segments.",
+    "steps": [
+      "Load transaction-level retail data.",
+      "Handle missing customer identifiers, returns and canceled transactions.",
+      "Aggregate transactions into customer-level RFM features.",
+      "Inspect skewness and apply appropriate scaling.",
+      "Compare K-Means and hierarchical clustering.",
+      "Evaluate cluster profiles and silhouette scores.",
+      "Assign descriptive names to the resulting customer segments."
+    ]
+  },
+  {
+    "id": "ml-idea-player-behavior-segmentation",
+    "title": "Player Behavior Clustering and Persona Discovery",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Python",
+      "Pandas"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Create a synthetic mobile game dataset with session duration, active days, purchases, level completion and advertisement interactions. Identify distinct patterns of player behavior.",
+    "why_it_matters": "Player segmentation helps product teams investigate how different audiences interact with game features.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "DBSCAN",
+      "PCA",
+      "Plotly"
+    ],
+    "deliverable": "A player segmentation dashboard containing cluster descriptions, feature distributions, retention comparisons and proposed product experiments.",
+    "success_criteria": "Produce stable and meaningful segments using behavior features only, then compare subsequent retention as an external outcome.",
+    "steps": [
+      "Generate synthetic player behavior records.",
+      "Aggregate the events into player-level metrics.",
+      "Remove identifiers and future outcome variables from the clustering features.",
+      "Scale features and explore dimensionality reduction using PCA.",
+      "Compare K-Means, DBSCAN and hierarchical clustering.",
+      "Evaluate cluster separation and stability across different samples.",
+      "Compare later retention and monetization outcomes across segments.",
+      "Suggest testable improvements for individual segments."
+    ]
+  },
+  {
+    "id": "ml-idea-fraud-anomaly-benchmark",
+    "title": "Imbalanced Transaction Fraud Detection",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Use the anonymized Credit Card Fraud Detection dataset associated with the Machine Learning Group at ULB to compare supervised classification and anomaly detection methods.",
+    "why_it_matters": "Teaches how to evaluate models when important negative events are extremely rare.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Imbalanced-learn",
+      "XGBoost"
+    ],
+    "deliverable": "A fraud detection benchmark with precision-recall curves, anomaly scores, threshold analysis and simulated alert volumes.",
+    "success_criteria": "Evaluate PR-AUC, precision, recall and false positive rates on an untouched test set with the original class distribution.",
+    "steps": [
+      "Explore the distribution of legitimate and fraudulent transactions.",
+      "Create training and evaluation datasets.",
+      "Train a class-weighted logistic regression baseline.",
+      "Compare supervised tree models and Isolation Forest.",
+      "If testing oversampling, apply it only inside training folds.",
+      "Evaluate the precision-recall trade-off across thresholds.",
+      "Simulate the number of alerts under a fixed review capacity.",
+      "Discuss the limitations of anonymized dataset features."
+    ]
+  },
+  {
+    "id": "ml-idea-feature-engineering-laboratory",
+    "title": "Feature Engineering and Model Evaluation Laboratory",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Python",
+      "Pandas"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Use the Ames Housing dataset to measure the impact of missing value treatment, categorical encoding, feature transformations and feature selection on regression performance.",
+    "why_it_matters": "Demonstrates how preprocessing choices can affect model quality independently of algorithm complexity.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "SciPy",
+      "Matplotlib"
+    ],
+    "deliverable": "An experiment report containing preprocessing configurations, cross-validation results, error distributions and a final model pipeline.",
+    "success_criteria": "Use identical validation folds across experiments and quantify whether each feature engineering change improves out-of-sample performance.",
+    "steps": [
+      "Establish a simple baseline preprocessing pipeline.",
+      "Test alternative missing value treatments.",
+      "Compare categorical encoding strategies.",
+      "Experiment with log transformations and feature interactions.",
+      "Compare models with and without feature selection.",
+      "Record mean and variability of cross-validation scores.",
+      "Select the final configuration without consulting test results.",
+      "Summarize which transformations improved performance and why."
+    ]
+  },
+  {
+    "id": "ml-idea-game-telemetry-anomaly-detection",
+    "title": "Game Telemetry Anomaly Detection Monitor",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Python",
+      "Pandas"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Generate synthetic daily and hourly game telemetry with normal trends, weekly seasonality, sudden revenue changes, event logging failures and abnormal session counts.",
+    "why_it_matters": "Helps product analysts distinguish unusual data patterns from ordinary variability.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Isolation Forest",
+      "Plotly",
+      "Streamlit"
+    ],
+    "deliverable": "An anomaly monitoring dashboard highlighting abnormal observations, affected metrics and possible investigation priorities.",
+    "success_criteria": "Detect injected anomalies on unseen chronological data while measuring false alarms, missed anomalies and detection delays.",
+    "steps": [
+      "Generate time-stamped synthetic game metrics.",
+      "Add seasonality, random noise and labeled abnormal events.",
+      "Construct lagged features and historical rolling statistics using past observations only.",
+      "Implement rolling median and median absolute deviation baselines.",
+      "Train an Isolation Forest model on historical reference data.",
+      "Evaluate detection performance on subsequent periods.",
+      "Visualize anomalies and their surrounding context.",
+      "Document a practical investigation checklist."
+    ]
+  },
+  {
+    "id": "ml-idea-revenue-prediction",
+    "title": "Player Revenue and Lifetime Value Prediction",
+    "url": null,
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Pandas"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Build a synthetic free-to-play game dataset with historical player purchases and activity. Predict player revenue over a defined future period.",
+    "why_it_matters": "Revenue prediction supports acquisition analysis, monetization planning and player value estimation.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "Streamlit"
+    ],
+    "deliverable": "A two-stage revenue prediction system with payer probability estimates, conditional spending predictions and cohort-level revenue forecasts.",
+    "success_criteria": "Evaluate payer classification and revenue regression separately, report aggregate calibration and compare future revenue predictions against historical spending baselines.",
+    "steps": [
+      "Generate synthetic purchase and player activity histories.",
+      "Define a fixed observation period and a non-overlapping future revenue horizon.",
+      "Construct recency, frequency, spending and engagement features.",
+      "Train a classifier to estimate future payer probability.",
+      "Train a regression model to estimate spending conditional on paying.",
+      "Combine both predictions into expected future player revenue.",
+      "Evaluate player-level MAE and aggregate revenue prediction errors.",
+      "Inspect feature contributions and communicate uncertainty."
+    ]
+  },
+  {
+    "id": "ml-idea-fashion-neural-network",
+    "title": "Neural Network Clothing Classifier",
+    "url": null,
+    "topic": [
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Build a multilayer perceptron using Fashion-MNIST and study how architecture and training parameters affect classification performance.",
+    "why_it_matters": "Provides hands-on understanding of neurons, activation functions, backpropagation and neural network optimization.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Torchvision",
+      "Matplotlib"
+    ],
+    "deliverable": "A neural network notebook containing learning curves, confusion matrices and examples of incorrect predictions.",
+    "success_criteria": "Outperform a simple linear classifier on unseen images and explain which clothing categories are most difficult to distinguish.",
+    "steps": [
+      "Load Fashion-MNIST and inspect image samples.",
+      "Create training, validation and test subsets.",
+      "Normalize the images and construct data loaders.",
+      "Build a fully connected neural network.",
+      "Train using cross-entropy loss and backpropagation.",
+      "Compare different hidden layer sizes and learning rates.",
+      "Evaluate the final model and visualize misclassified images."
+    ]
+  },
+  {
+    "id": "ml-idea-cnn-object-classification",
+    "title": "CNN Image Classification Benchmark",
+    "url": null,
+    "topic": [
+      "Deep Learning",
+      "Machine Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Use CIFAR-10 to benchmark a multilayer perceptron against a convolutional neural network and investigate the effect of image augmentation.",
+    "why_it_matters": "Demonstrates why convolutional architectures are useful for learning spatial patterns in images.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Torchvision",
+      "CNN",
+      "Matplotlib"
+    ],
+    "deliverable": "A computer vision benchmark containing model architectures, validation curves, test accuracy and category-level performance.",
+    "success_criteria": "Compare models under consistent evaluation conditions and quantify the effect of augmentation on generalization.",
+    "steps": [
+      "Load and visualize CIFAR-10 images.",
+      "Create a validation subset from the training data.",
+      "Train a fully connected neural network baseline.",
+      "Build a CNN using convolutions, ReLU and pooling.",
+      "Evaluate a second CNN configuration with training-time augmentation.",
+      "Compare validation curves and computational costs.",
+      "Evaluate selected models on the held-out test set.",
+      "Analyze class-level confusion and failure cases."
+    ]
+  },
+  {
+    "id": "ml-idea-game-review-sentiment",
+    "title": "Game Review Sentiment Analysis",
+    "url": null,
+    "topic": [
+      "Deep Learning",
+      "Machine Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Start with the IMDB movie review dataset to benchmark a sequence classifier, then evaluate its adaptability using appropriately licensed and labeled public game reviews.",
+    "why_it_matters": "Connects sequence modeling to player feedback, product sentiment and customer experience analysis.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Keras",
+      "LSTM",
+      "Streamlit"
+    ],
+    "deliverable": "A sentiment classification application displaying predictions, confidence scores and examples of model errors.",
+    "success_criteria": "Compare TF-IDF logistic regression with an LSTM using macro F1-score and evaluate performance separately on game-domain reviews.",
+    "steps": [
+      "Load and inspect the IMDB review dataset.",
+      "Create separate training, validation and test sets.",
+      "Train a TF-IDF logistic regression baseline.",
+      "Convert reviews into integer sequences and pad them consistently.",
+      "Build an embedding-based LSTM classifier.",
+      "Train the model using dropout and early stopping.",
+      "Compare the models on unseen reviews.",
+      "Evaluate domain shift using labeled game reviews.",
+      "Build a sentiment demonstration interface."
+    ]
+  },
+  {
+    "id": "ml-idea-lstm-player-activity-forecast",
+    "title": "Player Activity Forecasting with LSTM and GRU",
+    "url": null,
+    "topic": [
+      "Deep Learning",
+      "Machine Learning",
+      "Statistics",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Create a synthetic daily active user dataset containing weekly seasonality, game updates, promotional events and long-term trends. Forecast future active player counts.",
+    "why_it_matters": "Develops sequential forecasting skills relevant to product planning and monitoring game engagement.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "PyTorch",
+      "LSTM",
+      "GRU",
+      "Plotly"
+    ],
+    "deliverable": "A forecasting notebook and dashboard comparing actual player activity against future predictions from multiple models.",
+    "success_criteria": "Use rolling chronological evaluation and compare MAE and RMSE against naive and seasonal-naive forecasting baselines.",
+    "steps": [
+      "Generate a synthetic daily active user time series.",
+      "Analyze trend, seasonality and unusually large changes.",
+      "Create naive and seasonal-naive forecasts.",
+      "Build historical input sequences using sliding windows.",
+      "Fit scaling parameters using training data only.",
+      "Train separate LSTM and GRU forecasting models.",
+      "Tune sequence length using chronological validation.",
+      "Evaluate one-step and multi-step prediction errors.",
+      "Explain whether the deep learning models justify their added complexity."
+    ]
+  },
+  {
+    "id": "ml-idea-deep-learning-regularisation",
+    "title": "Deep Learning Training and Regularisation Experiment Lab",
+    "url": null,
+    "topic": [
+      "Deep Learning",
+      "Statistics",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Investigate the effects of dropout, weight decay, batch normalization, early stopping and learning rate schedules on neural network training using Fashion-MNIST or CIFAR-10.",
+    "why_it_matters": "Develops practical understanding of overfitting, optimization stability and controlled neural network experimentation.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Torchvision",
+      "TensorBoard",
+      "Matplotlib"
+    ],
+    "deliverable": "An experiment tracking report with training curves, validation curves, configuration comparisons and reproducible model settings.",
+    "success_criteria": "Compare controlled training runs across multiple random seeds and report validation performance, generalization gaps and computational costs.",
+    "steps": [
+      "Select a fixed dataset and neural network architecture.",
+      "Establish a baseline without additional regularisation.",
+      "Test different dropout configurations independently.",
+      "Evaluate weight decay and batch normalization.",
+      "Compare SGD and Adam under documented learning rate settings.",
+      "Introduce early stopping and learning rate scheduling.",
+      "Repeat key experiments using multiple random seeds.",
+      "Select the final configuration using validation performance.",
+      "Evaluate the selected configuration on the untouched test set."
+    ]
+  },
+  {
+    "id": "ml-idea-autoencoder-anomaly-detection",
+    "title": "Deep Autoencoder for Anomaly Detection",
+    "url": null,
+    "topic": [
+      "Deep Learning",
+      "Machine Learning",
+      "Statistics",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Build an autoencoder using synthetic multivariate game telemetry or the UCI Human Activity Recognition Using Smartphones dataset with a clearly defined experimental anomaly scenario.",
+    "why_it_matters": "Introduces unsupervised deep representation learning and reconstruction-based anomaly detection.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "PyTorch",
+      "Autoencoder",
+      "Scikit-learn",
+      "Plotly"
+    ],
+    "deliverable": "An anomaly detection notebook and dashboard containing reconstruction errors, thresholds and detailed comparisons against classical methods.",
+    "success_criteria": "Evaluate detection precision, recall and false positive rates using known injected or held-out anomalies and compare performance with Isolation Forest.",
+    "steps": [
+      "Prepare multivariate numerical observations.",
+      "Define normal behavior and a separate evaluation anomaly scenario.",
+      "Create training, validation and test partitions.",
+      "Normalize features using training observations only.",
+      "Build an encoder-decoder neural network.",
+      "Train the autoencoder to reconstruct normal observations.",
+      "Calculate reconstruction errors on validation data.",
+      "Select an anomaly threshold using a documented rule.",
+      "Compare detection performance with Isolation Forest.",
+      "Visualize anomalous observations and document failure cases."
+    ]
+  },
+  {
+    "id": "nlp-player-review-sentiment",
+    "title": "Player Review Sentiment Analysis",
+    "url": null,
+    "topic": [
+      "NLP",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Build a sentiment classification system that identifies positive and negative opinions in gaming reviews. Dataset suggestion: public game reviews with sentiment labels or the IMDb movie review dataset as a starting benchmark.",
+    "why_it_matters": "Understanding player sentiment helps product teams identify dissatisfaction and prioritize further investigation.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "NLTK",
+      "Streamlit"
+    ],
+    "deliverable": "An interactive sentiment analysis dashboard with predictions, frequently mentioned terms, sentiment distribution and model performance.",
+    "success_criteria": "Evaluate on held-out reviews, compare against a majority-class baseline and report precision, recall, F1-score and representative errors.",
+    "steps": [
+      "Collect a permitted labeled review dataset.",
+      "Remove duplicates and inspect class balance.",
+      "Split the dataset into training and testing subsets.",
+      "Build a TF-IDF and logistic regression pipeline.",
+      "Evaluate model predictions and examine misclassified reviews.",
+      "Create a Streamlit dashboard for sentiment exploration."
+    ]
+  },
+  {
+    "id": "nlp-support-ticket-classification",
+    "title": "Intelligent Support Ticket Classifier",
+    "url": null,
+    "topic": [
+      "NLP",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Automatically classify support requests into issue categories. Dataset suggestion: create 1000 synthetic support tickets covering login, payments, crashes, connectivity and gameplay.",
+    "why_it_matters": "Automatic ticket categorization can reduce manual processing and highlight common customer problems.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Streamlit"
+    ],
+    "deliverable": "A ticket classification application with category predictions and an issue frequency dashboard.",
+    "success_criteria": "Achieve measurable improvement over a simple baseline, report macro F1-score and flag uncertain classifications for manual review.",
+    "steps": [
+      "Define issue categories and labeling rules.",
+      "Generate and manually inspect synthetic tickets.",
+      "Create TF-IDF text features.",
+      "Train naive Bayes and logistic regression classifiers.",
+      "Compare category-level performance.",
+      "Build a dashboard showing issue volumes and classification errors."
+    ]
+  },
+  {
+    "id": "nlp-feedback-duplicate-detector",
+    "title": "Semantic Duplicate Bug Report Detector",
+    "url": null,
+    "topic": [
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Identify bug reports describing the same issue using different wording. Dataset suggestion: create synthetic game bug reports with manually assigned duplicate groups or use public issue reports with explicit duplicate labels.",
+    "why_it_matters": "Detecting duplicate issues helps product and engineering teams consolidate feedback and estimate the number of distinct problems.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Sentence Transformers",
+      "Pandas",
+      "Scikit-learn",
+      "Streamlit"
+    ],
+    "deliverable": "A semantic search application that retrieves potentially duplicate reports and displays similarity scores.",
+    "success_criteria": "Measure precision, recall and precision at k against manually labeled duplicate groups and analyze false matches.",
+    "steps": [
+      "Prepare reports with known duplicate relationships.",
+      "Build a TF-IDF similarity baseline.",
+      "Generate sentence embeddings.",
+      "Calculate cosine similarity between reports.",
+      "Tune the similarity threshold on validation data.",
+      "Build a searchable duplicate detection interface."
+    ]
+  },
+  {
+    "id": "nlp-review-topic-discovery",
+    "title": "Customer Feedback Topic Mining",
+    "url": null,
+    "topic": [
+      "NLP",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Discover recurring subjects in unstructured customer feedback. Dataset suggestion: public product reviews or a synthetic collection of mobile game feedback.",
+    "why_it_matters": "Topic discovery can reveal recurring issues and emerging customer concerns without requiring every document to be labeled.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "BERTopic",
+      "Sentence Transformers",
+      "Plotly"
+    ],
+    "deliverable": "A topic exploration dashboard displaying representative reviews, topic keywords and topic prevalence.",
+    "success_criteria": "Produce interpretable topics, compare stability across runs and manually assess representative documents from each topic.",
+    "steps": [
+      "Prepare and clean the review dataset.",
+      "Explore frequent terms and document lengths.",
+      "Build an NMF topic modeling baseline using TF-IDF.",
+      "Experiment with BERTopic and sentence embeddings.",
+      "Inspect representative documents and assign understandable topic names.",
+      "Visualize topic frequency and limitations."
+    ]
+  },
+  {
+    "id": "nlp-named-entity-extraction",
+    "title": "Named Entity Recognition for Business News",
+    "url": null,
+    "topic": [
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Extract company names, people, locations and other relevant entities from business articles. Dataset suggestion: CoNLL-2003 for benchmarking and a small set of permitted business articles for domain testing.",
+    "why_it_matters": "Named entity recognition helps convert unstructured documents into searchable and analyzable structured records.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "spaCy",
+      "Transformers",
+      "Pandas",
+      "Streamlit"
+    ],
+    "deliverable": "An entity extraction application with highlighted entities, structured tables and CSV export.",
+    "success_criteria": "Report entity-level precision, recall and F1-score on labeled examples and distinguish exact matches from partial matches.",
+    "steps": [
+      "Study the dataset entity labels.",
+      "Run a pretrained spaCy pipeline.",
+      "Experiment with a compatible pretrained transformer NER model.",
+      "Map model outputs to a consistent label scheme.",
+      "Compare the models on labeled examples.",
+      "Build an interface for uploading and analyzing permitted documents."
+    ]
+  },
+  {
+    "id": "nlp-llm-prompt-benchmark",
+    "title": "Prompt Engineering Performance Benchmark",
+    "url": null,
+    "topic": [
+      "LLMs",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Investigate how different prompt designs affect classification and extraction accuracy. Dataset suggestion: create 150 synthetic customer messages with manually verified category labels and expected structured outputs.",
+    "why_it_matters": "Prompt engineering becomes more reliable when decisions are based on controlled experiments instead of isolated examples.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Transformers",
+      "Pydantic",
+      "Plotly"
+    ],
+    "deliverable": "A benchmark report comparing zero-shot, few-shot and structured output prompts.",
+    "success_criteria": "Compare accuracy, format compliance, latency and failure patterns using identical held-out examples.",
+    "steps": [
+      "Define classification and information extraction tasks.",
+      "Create a labeled evaluation dataset.",
+      "Write zero-shot and few-shot prompt variants.",
+      "Run each prompt against the same model and test set.",
+      "Validate generated output formats.",
+      "Visualize performance and recommend the best tested configuration."
+    ]
+  },
+  {
+    "id": "nlp-structured-information-extractor",
+    "title": "LLM-Based Structured Information Extractor",
+    "url": null,
+    "topic": [
+      "LLMs",
+      "NLP",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Convert unstructured text into validated structured records. Dataset suggestion: synthetic order confirmations, product complaints and customer service emails.",
+    "why_it_matters": "Structured extraction can reduce manual data preparation and support downstream analytics workflows.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pydantic",
+      "Pandas",
+      "Transformers",
+      "Streamlit"
+    ],
+    "deliverable": "A document processing application that extracts requested fields and exports validated CSV or JSON records.",
+    "success_criteria": "Measure field-level accuracy, missing-field handling and schema validity against manually verified records.",
+    "steps": [
+      "Define the desired output schema.",
+      "Generate synthetic documents and corresponding ground truth.",
+      "Create extraction prompts with explicit field instructions.",
+      "Validate responses using Pydantic.",
+      "Handle incomplete or invalid responses without inventing missing information.",
+      "Build a review interface and export functionality."
+    ]
+  },
+  {
+    "id": "nlp-grounded-summary-evaluator",
+    "title": "LLM Hallucination and Summarization Evaluation",
+    "url": null,
+    "topic": [
+      "LLMs",
+      "NLP",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Evaluate whether generated summaries remain faithful to source documents. Dataset suggestion: XSum, CNN/DailyMail or synthetic reports containing known facts and numerical values.",
+    "why_it_matters": "Analysts need summaries that preserve source facts and do not introduce fabricated information.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Transformers",
+      "Hugging Face Datasets",
+      "Pandas",
+      "Evaluate"
+    ],
+    "deliverable": "An evaluation dashboard showing summary coverage, factual errors, unsupported claims and example failures.",
+    "success_criteria": "Report human-assessed factual consistency alongside automatic summary metrics and distinguish factual accuracy from word overlap.",
+    "steps": [
+      "Select a set of source documents and reference summaries.",
+      "Generate summaries using a pretrained language model.",
+      "Calculate ROUGE scores for reference overlap.",
+      "Create a rubric for factual correctness and completeness.",
+      "Manually evaluate a representative sample of generated summaries.",
+      "Compare different prompts and document unsupported claims."
+    ]
+  },
+  {
+    "id": "nlp-lora-feedback-classifier",
+    "title": "Fine-Tuned Small LLM for Feedback Classification",
+    "url": null,
+    "topic": [
+      "LLMs",
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Adapt a small instruction-following language model to a specific feedback classification task. Dataset suggestion: synthetic player messages with verified issue labels and instruction-response pairs.",
+    "why_it_matters": "This project demonstrates when parameter-efficient fine-tuning may improve a specialized language task.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Transformers",
+      "TRL",
+      "PEFT",
+      "LoRA"
+    ],
+    "deliverable": "A fine-tuned adapter, inference notebook and comparison report covering traditional classifiers, prompting and fine-tuning.",
+    "success_criteria": "Evaluate on an independent test set and determine whether any performance gain justifies the additional computational and maintenance cost.",
+    "steps": [
+      "Create and manually review labeled feedback examples.",
+      "Reserve independent validation and test subsets.",
+      "Measure baseline performance using a conventional classifier and prompting.",
+      "Format the training examples with the model chat template.",
+      "Train a LoRA adapter on suitable hardware.",
+      "Compare held-out performance and document training settings."
+    ]
+  },
+  {
+    "id": "nlp-model-selection-dashboard",
+    "title": "LLM Model Selection and Evaluation Dashboard",
+    "url": null,
+    "topic": [
+      "LLMs",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Compare multiple language models based on suitability for specific business tasks. Dataset suggestion: a self-created benchmark with 200 labeled classification, extraction and question-answering examples.",
+    "why_it_matters": "Choosing a language model requires balancing quality, reliability, latency and operating cost rather than relying on popularity.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Transformers",
+      "Promptfoo",
+      "Streamlit",
+      "Plotly"
+    ],
+    "deliverable": "An interactive model comparison dashboard with task-level scores, response latency and measured resource usage.",
+    "success_criteria": "Use identical test examples and reproducible settings, report uncertainty and explain model-specific trade-offs.",
+    "steps": [
+      "Define business-oriented evaluation tasks.",
+      "Prepare ground-truth answers and scoring rules.",
+      "Select two or more accessible language models.",
+      "Run standardized evaluations with recorded configurations.",
+      "Measure correctness, latency, schema compliance and reported usage.",
+      "Build a dashboard and justify model recommendations for each task."
+    ]
+  },
+  {
+    "id": "nlp-original-image-prompt-studio",
+    "title": "Generative Image Prompt Experimentation Studio",
+    "url": null,
+    "topic": [
+      "Generative AI",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Study how prompt wording and generation settings affect original images. Dataset suggestion: create a collection of 50 original prompts describing landscapes, fantasy objects and abstract designs.",
+    "why_it_matters": "Controlled image generation experiments help evaluate creative tools and understand their limitations.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Diffusers",
+      "PyTorch",
+      "Pillow",
+      "Gradio"
+    ],
+    "deliverable": "An image gallery comparing generated results across prompts, seeds and supported inference settings.",
+    "success_criteria": "Record reproducible generation settings and evaluate prompt alignment, visual quality and diversity using a consistent rubric.",
+    "steps": [
+      "Select an accessible image generation model.",
+      "Check the model license and hardware requirements.",
+      "Prepare original descriptive prompts.",
+      "Generate image variants under controlled settings.",
+      "Record seeds, inference steps and model versions.",
+      "Present the results in an interactive gallery."
+    ]
+  },
+  {
+    "id": "nlp-product-insight-narrative-generator",
+    "title": "AI Product Analytics Report Generator",
+    "url": null,
+    "topic": [
+      "Generative AI",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Generate draft business summaries from precomputed product metrics. Dataset suggestion: synthetic mobile game daily metrics containing active users, retention, revenue, conversion and session duration.",
+    "why_it_matters": "This project combines product analytics and generative AI while demonstrating the importance of factual validation.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "Transformers",
+      "Streamlit",
+      "Plotly"
+    ],
+    "deliverable": "A dashboard that calculates product KPIs and generates a reviewable weekly performance narrative.",
+    "success_criteria": "Verify every reported numerical claim against calculated metrics and clearly separate observations from unproven explanations.",
+    "steps": [
+      "Generate a synthetic product analytics dataset.",
+      "Calculate KPIs deterministically using pandas or SQL.",
+      "Identify important changes against comparison periods.",
+      "Pass only validated aggregates to the language model.",
+      "Generate a structured analytical summary.",
+      "Check factual consistency and display the narrative alongside the underlying charts."
+    ]
+  },
+  {
+    "id": "nlp-synthetic-text-quality-audit",
+    "title": "Synthetic Text Generation and Quality Audit",
+    "url": null,
+    "topic": [
+      "Generative AI",
+      "NLP",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Generate synthetic labeled text and investigate whether it improves a classification model. Dataset suggestion: a small permitted labeled sentiment or support ticket dataset plus generated examples.",
+    "why_it_matters": "Synthetic data can address limited training examples, but duplicated patterns and biased generated labels may reduce real-world performance.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Transformers",
+      "Sentence Transformers",
+      "Scikit-learn"
+    ],
+    "deliverable": "A synthetic dataset, quality assessment report and controlled data augmentation experiment.",
+    "success_criteria": "Compare models trained with and without synthetic augmentation on the same untouched real evaluation data and report diversity and duplication.",
+    "steps": [
+      "Prepare and split a permitted labeled dataset.",
+      "Train a baseline text classifier.",
+      "Generate additional labeled training examples.",
+      "Inspect generated labels and remove duplicates.",
+      "Train another classifier using the augmented training dataset.",
+      "Compare performance on the untouched test set and analyze limitations."
+    ]
+  },
+  {
+    "id": "nlp-mini-diffusion-from-scratch",
+    "title": "Small Diffusion Model from Scratch",
+    "url": null,
+    "topic": [
+      "Generative AI",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Implement a small denoising diffusion model to understand how images can be generated from random noise. Dataset suggestion: MNIST or Fashion-MNIST.",
+    "why_it_matters": "Implementing the core diffusion process builds mathematical and practical understanding beyond simply calling pretrained models.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Torchvision",
+      "NumPy",
+      "Matplotlib"
+    ],
+    "deliverable": "A documented training notebook with noise schedules, training curves and generated image samples.",
+    "success_criteria": "Demonstrate the forward and reverse diffusion processes, monitor validation loss and evaluate image diversity using a documented assessment method.",
+    "steps": [
+      "Load and normalize the image dataset.",
+      "Implement a simple Gaussian noise schedule.",
+      "Construct a small timestep-conditioned denoising network.",
+      "Train the network to predict added noise.",
+      "Implement the reverse sampling process.",
+      "Compare generated images across training checkpoints and random seeds."
+    ]
+  },
+  {
+    "id": "nlp-responsible-generative-ai-audit",
+    "title": "Responsible Generative AI Evaluation Toolkit",
+    "url": null,
+    "topic": [
+      "Generative AI",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Build a structured evaluation framework for factual reliability, fairness, privacy and appropriate handling of unsafe or out-of-scope requests. Dataset suggestion: create a controlled synthetic test collection covering factual questions, ambiguous requests and fictional sensitive information.",
+    "why_it_matters": "Responsible AI evaluation helps identify deployment risks and prevents teams from treating generated content as automatically reliable.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "Promptfoo",
+      "Transformers",
+      "Pydantic",
+      "Streamlit"
+    ],
+    "deliverable": "An AI evaluation toolkit with test case reports, failure categorization, a risk dashboard and documented human review procedures.",
+    "success_criteria": "Measure task accuracy, factual reliability, privacy handling and appropriate response behavior using clear scoring rubrics and human-reviewed examples.",
+    "steps": [
+      "Define the intended model use case and its boundaries.",
+      "Create synthetic evaluation scenarios without real personal information.",
+      "Define expected behavior and scoring rules for each scenario.",
+      "Run controlled evaluations against an authorized model.",
+      "Review failures and categorize their potential impact.",
+      "Build a risk dashboard and document mitigation measures and unresolved limitations."
+    ]
+  },
+  {
+    "id": "app-idea-game-knowledge-assistant",
+    "title": "Game Knowledge Base RAG Assistant",
+    "url": null,
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Build a question-answering assistant using public game manuals, FAQs and synthetic game documentation. Dataset suggestion: Collect 30 public or self-written game documentation files.",
+    "why_it_matters": "Demonstrates how retrieval-augmented generation can make product knowledge easier to discover.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "LangChain",
+      "Sentence Transformers",
+      "FAISS",
+      "Streamlit"
+    ],
+    "deliverable": "An interactive document assistant displaying generated answers, retrieved passages and document references.",
+    "success_criteria": "Evaluate at least 50 questions, report answer correctness and retrieval recall, and include questions with insufficient supporting evidence.",
+    "steps": [
+      "Collect and organize approved documentation.",
+      "Create document chunks with source metadata.",
+      "Generate embeddings and build a vector index.",
+      "Construct retrieval and generation pipelines.",
+      "Build a Streamlit interface with source attribution.",
+      "Evaluate retrieval quality and unsupported questions."
+    ]
+  },
+  {
+    "id": "app-idea-rag-retrieval-benchmark",
+    "title": "RAG Retrieval Strategy Benchmark",
+    "url": null,
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Compare keyword search, semantic search and hybrid retrieval on the same document collection. Dataset suggestion: Use the SciFact dataset from BEIR or an original document collection with labeled relevant passages.",
+    "why_it_matters": "Shows how to measure the performance of RAG components rather than relying on subjective chatbot demonstrations.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Sentence Transformers",
+      "BM25",
+      "FAISS",
+      "Pandas",
+      "Streamlit"
+    ],
+    "deliverable": "A retrieval evaluation dashboard comparing recall at K, MRR, ranking quality and query latency.",
+    "success_criteria": "Evaluate all strategies on identical queries and relevance judgments, and identify meaningful speed and accuracy tradeoffs.",
+    "steps": [
+      "Prepare a document corpus and query relevance labels.",
+      "Implement BM25 keyword retrieval.",
+      "Implement dense vector retrieval.",
+      "Create a hybrid retrieval strategy using rank fusion.",
+      "Evaluate retrieval accuracy and latency.",
+      "Recommend retrieval settings based on measured results."
+    ]
+  },
+  {
+    "id": "app-idea-rag-financial-research",
+    "title": "Annual Report Research Assistant",
+    "url": null,
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Build a financial document assistant that retrieves relevant annual report passages and explains financial metrics. Dataset suggestion: Public annual reports from selected Nifty 100 companies.",
+    "why_it_matters": "Extends financial analytics portfolio experience into document retrieval, grounded generation and numerical evidence validation.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "PyMuPDF",
+      "LangChain",
+      "Chroma",
+      "Pandas",
+      "Streamlit"
+    ],
+    "deliverable": "A searchable annual report assistant with company filters, year filters, page references and numerical evidence.",
+    "success_criteria": "Evaluate factual and numerical questions against source reports, distinguish reported figures from calculated ratios and abstain when evidence is unavailable.",
+    "steps": [
+      "Collect publicly available reports for several companies and years.",
+      "Extract text, tables and page metadata.",
+      "Index document sections with company and year labels.",
+      "Implement filtered retrieval and grounded answer generation.",
+      "Validate numerical calculations using deterministic Python functions.",
+      "Evaluate source attribution and answer accuracy."
+    ]
+  },
+  {
+    "id": "app-idea-csv-quality-agent",
+    "title": "AI Data Quality and Cleaning Agent",
+    "url": null,
+    "topic": [
+      "Agentic AI",
+      "Python",
+      "LLMs"
+    ],
+    "level": "Beginner",
+    "type": "Portfolio idea",
+    "description": "Build a tool-using assistant that profiles CSV files, identifies data quality problems and recommends cleaning operations. Dataset suggestion: Generate corrupted copies of the UCI Online Retail dataset or synthetic customer records.",
+    "why_it_matters": "Provides a practical automation portfolio project suitable for data-cleaning and analytics freelancing.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "smolagents",
+      "Pandera",
+      "Streamlit"
+    ],
+    "deliverable": "A CSV validation application with a data quality report, proposed cleaning plan and approved cleaned-file export.",
+    "success_criteria": "Detect deliberately injected duplicates, missing values and malformed records while preserving the original dataset and requiring approval for modifications.",
+    "steps": [
+      "Generate datasets containing known quality problems.",
+      "Create deterministic profiling and validation tools.",
+      "Connect the tools to an AI agent.",
+      "Generate a proposed cleaning plan.",
+      "Require human approval before applying transformations.",
+      "Compare cleaned outputs against expected corrections."
+    ]
+  },
+  {
+    "id": "app-idea-product-analytics-agent",
+    "title": "Mobile Game Product Analytics Assistant",
+    "url": null,
+    "topic": [
+      "Agentic AI",
+      "Python",
+      "LLMs"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Build a read-only analytics assistant that answers product questions using approved metric calculation tools. Dataset suggestion: Synthetic player profiles, daily activity, sessions, purchases and rewarded ad events.",
+    "why_it_matters": "Combines agentic AI with practical gaming analysis and automated product reporting.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "LangGraph",
+      "DuckDB",
+      "Pandas",
+      "Pydantic",
+      "Streamlit"
+    ],
+    "deliverable": "An assistant capable of calculating retention, active users, conversion and revenue metrics with supporting data tables.",
+    "success_criteria": "Compare at least 30 agent-generated answers against independently calculated metrics and prevent unrestricted database writes.",
+    "steps": [
+      "Generate realistic synthetic player telemetry.",
+      "Define metric formulas and data grain.",
+      "Create validated read-only query and calculation tools.",
+      "Build a stateful agent for routing analytical questions.",
+      "Return calculations with relevant filters and date ranges.",
+      "Evaluate numerical accuracy and tool-use failures."
+    ]
+  },
+  {
+    "id": "app-idea-agentic-anomaly-investigator",
+    "title": "Agentic KPI Anomaly Investigation System",
+    "url": null,
+    "topic": [
+      "Agentic AI",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Create a controlled agent workflow that investigates unexpected changes in product metrics. Dataset suggestion: Synthetic daily product telemetry with injected outages, acquisition changes and reporting errors.",
+    "why_it_matters": "Demonstrates how agents can assist with structured investigation while distinguishing potential explanations from confirmed causes.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "LangGraph",
+      "Pandas",
+      "DuckDB",
+      "Plotly",
+      "Pydantic"
+    ],
+    "deliverable": "An anomaly investigation dashboard with metric alerts, segment breakdowns, evidence summaries and proposed next steps.",
+    "success_criteria": "Detect known injected anomalies, identify supported explanations and avoid claiming confirmed causality without adequate evidence.",
+    "steps": [
+      "Generate telemetry with documented incident scenarios.",
+      "Implement statistical anomaly detection.",
+      "Create tools for segment analysis and data validation.",
+      "Build a workflow that selects investigation steps.",
+      "Summarize supporting evidence and unresolved hypotheses.",
+      "Evaluate accuracy, execution cost and false alerts."
+    ]
+  },
+  {
+    "id": "app-idea-churn-deployment-api",
+    "title": "Production-Ready Player Churn Prediction API",
+    "url": null,
+    "topic": [
+      "MLOps",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Train and deploy a player churn model as a monitored prediction API. Dataset suggestion: Public KKBox churn data or synthetic game activity records with clearly defined churn labels.",
+    "why_it_matters": "Transforms a conventional classification portfolio project into a reproducible machine learning service.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "MLflow",
+      "FastAPI",
+      "Docker",
+      "pytest"
+    ],
+    "deliverable": "A containerized churn scoring API with request validation, model tracking, automated tests and example requests.",
+    "success_criteria": "Reproduce training runs, prevent temporal leakage, validate API inputs and return predictions consistent with the training pipeline.",
+    "steps": [
+      "Define churn labels and observation windows.",
+      "Prepare time-aware training and validation datasets.",
+      "Train and compare classification baselines.",
+      "Track model parameters, metrics and artifacts.",
+      "Expose the selected model through FastAPI.",
+      "Containerize and test the service."
+    ]
+  },
+  {
+    "id": "app-idea-ml-model-monitoring",
+    "title": "Machine Learning Drift and Performance Monitoring Dashboard",
+    "url": null,
+    "topic": [
+      "MLOps",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Monitor a deployed model as incoming feature distributions and prediction quality change. Dataset suggestion: UCI Bank Marketing data or synthetic customer churn data with injected distribution shifts.",
+    "why_it_matters": "Demonstrates how model reliability can decline after deployment and how monitoring supports maintenance decisions.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Evidently",
+      "Scikit-learn",
+      "Pandas",
+      "MLflow",
+      "Streamlit"
+    ],
+    "deliverable": "A monitoring dashboard showing feature drift, prediction distributions, model performance and alert history.",
+    "success_criteria": "Detect simulated distribution shifts, measure false alerts and distinguish data drift from verified performance degradation.",
+    "steps": [
+      "Train a reference classification model.",
+      "Create simulated batches of incoming data.",
+      "Inject controlled feature and outcome distribution changes.",
+      "Calculate feature drift and prediction statistics.",
+      "Evaluate performance when outcome labels become available.",
+      "Define investigation and retraining criteria."
+    ]
+  },
+  {
+    "id": "app-idea-automated-ml-pipeline",
+    "title": "Automated Training and Batch Prediction Pipeline",
+    "url": null,
+    "topic": [
+      "MLOps",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Build an automated workflow that validates incoming data, trains candidate models and performs scheduled batch predictions. Dataset suggestion: UCI Online Retail data aggregated into customer-level features.",
+    "why_it_matters": "Demonstrates workflow orchestration, reproducible training and reliable delivery of model predictions.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Prefect",
+      "MLflow",
+      "Scikit-learn",
+      "Docker",
+      "GitHub Actions",
+      "pytest"
+    ],
+    "deliverable": "An orchestrated machine learning pipeline with versioned model artifacts, validation reports and batch scoring outputs.",
+    "success_criteria": "Run the same pipeline reproducibly, reject invalid inputs, promote models only after predefined checks and recover from failed tasks.",
+    "steps": [
+      "Define prediction objectives and the dataset schema.",
+      "Implement separate ingestion, validation and feature preparation tasks.",
+      "Create reusable model training and evaluation scripts.",
+      "Track candidate models with MLflow.",
+      "Introduce validation gates for model promotion.",
+      "Schedule batch prediction and implement failure handling."
+    ]
+  },
+  {
+    "id": "app-idea-dau-forecasting",
+    "title": "Mobile Game Daily Active Users Forecasting",
+    "url": null,
+    "topic": [
+      "Time Series",
+      "Forecasting",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Forecast daily active users across game regions and identify expected changes during weekends and special events. Dataset suggestion: Synthetic daily DAU records covering two years with seasonality, growth and event effects.",
+    "why_it_matters": "DAU forecasting helps gaming product teams plan events, estimate demand and distinguish expected variation from unusual changes.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "StatsForecast",
+      "statsmodels",
+      "Plotly",
+      "Streamlit"
+    ],
+    "deliverable": "A dashboard showing historical DAU, 30-day forecasts, prediction intervals and regional forecast accuracy.",
+    "success_criteria": "Compare all models with a seasonal naive baseline using rolling-origin evaluation and report interval coverage.",
+    "steps": [
+      "Generate daily DAU data with known seasonal patterns.",
+      "Inspect missing dates, trend and seasonality.",
+      "Implement naive and seasonal naive forecasts.",
+      "Compare exponential smoothing and seasonal ARIMA models.",
+      "Evaluate using rolling historical forecast windows.",
+      "Present forecasts and uncertainty in a dashboard."
+    ]
+  },
+  {
+    "id": "app-idea-hierarchical-demand-forecasting",
+    "title": "Multi-Product Retail Demand Forecasting",
+    "url": null,
+    "topic": [
+      "Time Series",
+      "Forecasting",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Forecast demand across products, stores and categories while maintaining consistency between aggregated forecasts. Dataset suggestion: Kaggle M5 Forecasting Accuracy competition data.",
+    "why_it_matters": "Hierarchical forecasting is useful when operational decisions depend on forecasts at several levels of aggregation.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "StatsForecast",
+      "HierarchicalForecast",
+      "LightGBM",
+      "Plotly"
+    ],
+    "deliverable": "A forecasting system comparing product-level and aggregate forecasts with reconciliation and error reports.",
+    "success_criteria": "Use chronological evaluation, compare against appropriate baselines and verify consistency between aggregate and constituent forecasts.",
+    "steps": [
+      "Select a manageable subset of M5 sales series.",
+      "Construct product, store and category hierarchies.",
+      "Create statistical forecasting baselines.",
+      "Develop feature-based forecasts using available calendar information.",
+      "Reconcile forecasts across aggregation levels.",
+      "Compare accuracy and computational requirements."
+    ]
+  },
+  {
+    "id": "app-idea-game-revenue-forecast",
+    "title": "Game Revenue Forecasting and Scenario Analysis",
+    "url": null,
+    "topic": [
+      "Time Series",
+      "Forecasting",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Predict daily game revenue and explore alternative future activity and monetization scenarios. Dataset suggestion: Synthetic daily revenue data containing DAU, payer conversion, purchase value, promotions and calendar effects.",
+    "why_it_matters": "Revenue forecasting supports product planning and helps analysts communicate uncertainty associated with different business assumptions.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "statsmodels",
+      "LightGBM",
+      "Plotly",
+      "Streamlit"
+    ],
+    "deliverable": "A 30-day revenue forecasting dashboard with baseline, optimistic and pessimistic scenario estimates and historical backtest results.",
+    "success_criteria": "Avoid using unavailable future predictors, compare forecasts against simple baselines and clearly distinguish scenario assumptions from estimated causal effects.",
+    "steps": [
+      "Generate daily activity, spending and event datasets.",
+      "Inspect revenue volatility and seasonal structure.",
+      "Develop univariate revenue forecasting baselines.",
+      "Train models with lagged and known future calendar features.",
+      "Define alternative future scenarios with explicit assumptions.",
+      "Report forecast accuracy, uncertainty and scenario sensitivity."
+    ]
+  },
+  {
+    "id": "app-idea-ab-testing-platform",
+    "title": "Interactive A/B Testing and Experiment Validation Platform",
+    "url": null,
+    "topic": [
+      "Experimentation",
+      "A/B Testing",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Portfolio idea",
+    "description": "Build an experiment analysis application that detects assignment problems, estimates treatment effects and creates decision reports. Dataset suggestion: Public Cookie Cats A/B testing data and synthetic experiments with known treatment effects.",
+    "why_it_matters": "Directly demonstrates practical experimentation skills required in product analyst roles.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "SciPy",
+      "statsmodels",
+      "Plotly",
+      "Streamlit"
+    ],
+    "deliverable": "An interactive experiment dashboard with sample size planning, SRM checks, lift, confidence intervals, p-values and guardrail analysis.",
+    "success_criteria": "Validate statistical calculations against known examples, flag invalid assignment ratios and demonstrate appropriate uncertainty-aware recommendations.",
+    "steps": [
+      "Define experiment input schemas and metric types.",
+      "Implement prospective sample size and power calculations.",
+      "Add assignment balance and SRM checks.",
+      "Calculate treatment effects and confidence intervals.",
+      "Implement multiple-testing adjustments where appropriate.",
+      "Generate a structured experiment decision report."
+    ]
+  },
+  {
+    "id": "app-idea-cuped-variance-reduction",
+    "title": "CUPED and A/B Test Variance Reduction Experiment",
+    "url": null,
+    "topic": [
+      "Experimentation",
+      "A/B Testing",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Investigate whether pre-experiment player activity can improve the precision of randomized experiment estimates. Dataset suggestion: Synthetic player-level pre-experiment and post-experiment engagement records with randomized assignment and known treatment effects.",
+    "why_it_matters": "Variance reduction can improve experiment sensitivity without automatically increasing the number of participating users.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "SciPy",
+      "statsmodels",
+      "Matplotlib"
+    ],
+    "deliverable": "A simulation notebook comparing conventional difference-in-means estimates with CUPED-adjusted estimates across repeated experiments.",
+    "success_criteria": "Measure estimator bias, variance, confidence interval coverage, statistical power and false positive rates across different pre-period correlations.",
+    "steps": [
+      "Simulate randomized experiments with known treatment effects.",
+      "Generate pre-treatment covariates correlated with outcomes.",
+      "Calculate conventional treatment effect estimates.",
+      "Implement CUPED adjustment using pre-treatment information.",
+      "Repeat simulations across sample sizes and correlation strengths.",
+      "Compare precision and statistical validity."
+    ]
+  },
+  {
+    "id": "app-idea-feature-rollout-causal-impact",
+    "title": "Causal Impact of a Staggered Game Feature Rollout",
+    "url": null,
+    "topic": [
+      "Experimentation",
+      "A/B Testing",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Portfolio idea",
+    "description": "Estimate the impact of a feature introduced in different game regions at different times. Dataset suggestion: Synthetic regional activity and revenue panels containing rollout dates, pre-period observations and known treatment effects.",
+    "why_it_matters": "Demonstrates how product analysts can investigate non-randomized launches when conventional A/B testing is unavailable.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "tech": [
+      "Python",
+      "Pandas",
+      "statsmodels",
+      "DoWhy",
+      "NumPy",
+      "Plotly"
+    ],
+    "deliverable": "A causal impact case study with pre-trend visualizations, treatment effect estimates, placebo tests and sensitivity analyses.",
+    "success_criteria": "Recover known simulated treatment effects under valid assumptions, investigate violations of parallel trends and avoid inappropriate comparisons when treatment effects vary over time.",
+    "steps": [
+      "Generate regional product metrics with staggered rollout dates.",
+      "Specify a causal question and assumptions before analysis.",
+      "Visualize treated and comparison group pre-intervention trends.",
+      "Implement a simple two-group difference-in-differences baseline.",
+      "Estimate group-time treatment effects using suitable not-yet-treated or never-treated comparisons.",
+      "Run placebo and sensitivity checks and summarize limitations."
+    ]
+  }
+]

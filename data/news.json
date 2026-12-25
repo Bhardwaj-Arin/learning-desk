@@ -1,0 +1,78 @@
+[
+  {
+    "id": "news-human-oversight-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "topic": [
+      "Agentic AI",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "OpenAI’s research announcement on measuring human oversight in agent-mediated research.",
+    "why_it_matters": "Consider how review and human accountability can be measured in agent workflows.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "source": "OpenAI",
+    "published_at": "2026-12-18T11:30:00Z",
+    "origin": "manual"
+  },
+  {
+    "id": "news-google-review-2026",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "topic": [
+      "AI Research",
+      "Agentic AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "Google’s year-end research roundup, with an emphasis on agentic AI.",
+    "why_it_matters": "Use the roundup to identify research themes and then read original studies.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "source": "Google AI",
+    "published_at": "2026-12-18T16:00:00Z",
+    "origin": "manual"
+  },
+  {
+    "id": "news-nemotron-asr",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "topic": [
+      "NLP",
+      "Deep Learning"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "A Hugging Face community blog post exploring Arabic speech recognition and prompt language.",
+    "why_it_matters": "Illustrates the importance of language-specific evaluation in speech and NLP systems.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-18T05:00:13Z",
+    "origin": "manual"
+  },
+  {
+    "id": "news-import-ai-484",
+    "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+    "topic": [
+      "AI Research",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Jack Clark’s Import AI newsletter discusses AI research and development topics.",
+    "why_it_matters": "Newsletter commentary can surface research, but follow links to original work before drawing conclusions.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "source": "Import AI",
+    "published_at": "2026-12-07T14:02:45Z",
+    "origin": "manual"
+  }
+]

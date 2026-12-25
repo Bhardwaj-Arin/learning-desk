@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "repo-pydsh",
+    "title": "Python Data Science Handbook",
+    "url": "https://github.com/jakevdp/PythonDataScienceHandbook",
+    "topic": [
+      "Python",
+      "Pandas",
+      "Statistics"
+    ],
+    "level": "Beginner",
+    "type": "Notebook collection",
+    "description": "Explore Jake VanderPlas’s executable examples for numerical computing, data manipulation and visualization.",
+    "why_it_matters": "Learn readable notebook structure instead of copying unexplained solutions.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "NumPy, pandas, visualization and basic scikit-learn",
+    "tech": [
+      "Python",
+      "Jupyter",
+      "NumPy",
+      "pandas",
+      "Matplotlib"
+    ],
+    "walkthrough": [
+      "Open the repository README and choose one pandas notebook.",
+      "Read the example and identify the input, transformation and output.",
+      "Create your own small synthetic table and reproduce the operation.",
+      "Change one input and explain how the result changes in a markdown cell."
+    ]
+  },
+  {
+    "id": "repo-ml-beginners",
+    "title": "ML for Beginners",
+    "url": "https://github.com/microsoft/ML-For-Beginners",
+    "topic": [
+      "Machine Learning",
+      "Statistics"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "Work through practical classical machine-learning lessons from Microsoft.",
+    "why_it_matters": "A structured project sequence is an approachable way to develop model-building habits.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Regression, classification, clustering and evaluation",
+    "tech": [
+      "Python",
+      "scikit-learn",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Open the README and select a regression or classification lesson.",
+      "Run or read the provided notebook step by step.",
+      "Write down why the target and features were selected.",
+      "Add a simple baseline and compare metrics on held-out data."
+    ]
+  },
+  {
+    "id": "repo-hands-on-ml",
+    "title": "Hands-On Machine Learning notebooks",
+    "url": "https://github.com/ageron/handson-ml3",
+    "topic": [
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "Study practical companion notebooks for classical ML and neural networks.",
+    "why_it_matters": "See complete examples of preprocessing, comparison and evaluation across model types.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Pipelines, model comparison and neural network fundamentals",
+    "tech": [
+      "Python",
+      "scikit-learn",
+      "TensorFlow",
+      "Keras"
+    ],
+    "walkthrough": [
+      "Choose a single notebook from the repository.",
+      "Map its data inputs, preprocessing and evaluation steps.",
+      "Recreate a simple baseline in a separate notebook.",
+      "Compare results and describe what you would change for a game churn task."
+    ]
+  },
+  {
+    "id": "repo-rag-scratch",
+    "title": "RAG from scratch",
+    "url": "https://github.com/langchain-ai/rag-from-scratch",
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Generative AI"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "Read a sequence of retrieval-augmented generation notebooks and examples.",
+    "why_it_matters": "Learn the components behind a document assistant and how retrieval affects its answers.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Document indexing, retrieval and generation workflows",
+    "tech": [
+      "Python",
+      "LangChain",
+      "Embeddings"
+    ],
+    "walkthrough": [
+      "Read the repository introduction and choose an early retrieval example.",
+      "Sketch its indexing and answering stages before running anything.",
+      "Use a few non-sensitive documents and inspect retrieved text.",
+      "Create ten test questions; record failures and adjust chunk size or retrieval settings."
+    ]
+  },
+  {
+    "id": "repo-mlops-zoomcamp",
+    "title": "MLOps Zoomcamp",
+    "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+    "topic": [
+      "MLOps",
+      "Machine Learning"
+    ],
+    "level": "Advanced",
+    "type": "Tutorial repository",
+    "description": "Study how machine-learning systems are organized for tracking, deployment and monitoring.",
+    "why_it_matters": "Develop production-minded habits useful when transitioning from analysis to data science.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Experiment tracking, deployment concepts and monitoring",
+    "tech": [
+      "Python",
+      "MLflow",
+      "Containers"
+    ],
+    "walkthrough": [
+      "Start with the README and experiment-tracking module.",
+      "Read setup requirements; do not install everything until you need it.",
+      "Sketch an experiment log for a simple churn baseline.",
+      "Track data versions, parameters and model metrics; design a drift alert."
+    ]
+  },
+  {
+    "id": "numpy-100-exercises",
+    "title": "100 NumPy Exercises — Nicolas P. Rougier",
+    "url": "https://github.com/rougier/numpy-100",
+    "topic": [
+      "Python",
+      "NumPy"
+    ],
+    "level": "Beginner",
+    "type": "Notebook collection",
+    "description": "A collection of 100 NumPy programming exercises with hints and solutions, ranging from basic array creation to advanced numerical operations.",
+    "why_it_matters": "Develops the numerical programming skills needed to manipulate analytical data efficiently without relying on unnecessary Python loops.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Array creation, indexing, broadcasting, reshaping, numerical aggregation, vectorization and moving averages.",
+    "tech": [
+      "Python",
+      "NumPy",
+      "Jupyter Notebook"
+    ],
+    "walkthrough": [
+      "Problem: Learn to express numerical operations efficiently through NumPy arrays.",
+      "Data: The exercises create artificial vectors, matrices and random numerical arrays. No business dataset is required.",
+      "Open 100_Numpy_exercises.ipynb and attempt the simplest array exercises before reading the solutions.",
+      "Study exercise 37, which constructs a matrix using broadcasting. This demonstrates how NumPy applies operations across compatible array dimensions.",
+      "Study exercise 50, which finds the array element nearest to a supplied value using absolute differences and argmin.",
+      "Study exercise 75, which implements moving averages using cumulative sums and an alternative sliding-window approach.",
+      "Compare your outputs with the code in 100_Numpy_exercises_with_solutions.md and test different input shapes.",
+      "Common mistakes: Confusing axes, assuming incompatible shapes can broadcast, unintentionally modifying array views and treating floating-point equality as exact.",
+      "Work application: Adapt the array operations to calculate player engagement distributions, smooth daily metrics and process simulated experiment data."
+    ]
+  },
+  {
+    "id": "pandas-chipotle-order-analysis",
+    "title": "Pandas Exercises — Chipotle Order Analysis",
+    "url": "https://github.com/guipsamora/pandas_exercises",
+    "topic": [
+      "Python",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Notebook collection",
+    "description": "Study restaurant order data through hands-on pandas exercises with separate questions and worked solutions.",
+    "why_it_matters": "Transaction analysis teaches the same grouping, data inspection and aggregation skills used in player purchase and in-game economy analysis.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Data loading, exploratory inspection, numerical conversions, grouping, product popularity and order-level aggregation.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Jupyter Notebook"
+    ],
+    "walkthrough": [
+      "Problem: Determine which products are ordered most often, examine transaction totals and calculate order-level metrics.",
+      "Data: The introductory Chipotle notebook uses 4,622 transaction lines containing order identifiers, quantities, item names, customization descriptions and prices.",
+      "Navigate to 01_Getting_&_Knowing_Your_Data/Chipotle and open Exercise_with_Solutions.ipynb after attempting the corresponding exercises.",
+      "Load the tab-separated dataset with read_csv and inspect the first rows, data types, shape and missing values. This establishes what each row represents.",
+      "Group records by item_name and sum quantities. Sort the resulting totals to identify frequently purchased products rather than merely frequently occurring rows.",
+      "Convert currency-formatted price strings to numerical values before calculating financial metrics.",
+      "Group by order_id to obtain one total per order and calculate average order value.",
+      "Common mistakes: The introductory solution multiplies item_price by quantity, although another exercise in the repository identifies item_price as an extended line price. Verify the price definition and avoid multiplying quantity twice. Also distinguish transaction rows from distinct orders.",
+      "Work application: Replace the restaurant dataset with synthetic game purchases to produce item popularity reports, average transaction value and monetization summaries. Reconcile all revenue totals against the source."
+    ]
+  },
+  {
+    "id": "pydata-movielens-analysis",
+    "title": "Python for Data Analysis — MovieLens Case Study",
+    "url": "https://github.com/wesm/pydata-book",
+    "topic": [
+      "Python",
+      "NumPy",
+      "Pandas"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "A real-world data analysis example from Wes McKinney's Python for Data Analysis repository, focusing on MovieLens ratings and combining multiple related datasets.",
+    "why_it_matters": "Teaches how to integrate behavioural records, entity attributes and user information in a reproducible analytical workflow.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Reading structured data, merging tables, aggregation, pivot tables, segmentation and popularity-adjusted comparisons.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Jupyter Notebook"
+    ],
+    "walkthrough": [
+      "Problem: Investigate movie ratings and whether preferences differ between groups of users.",
+      "Data: The MovieLens 1M dataset contains movie ratings, movie information and user attributes.",
+      "Use the repository's third-edition materials and open ch13.ipynb. The accompanying online chapter presents the data analysis examples.",
+      "Read the ratings, movies and users files into DataFrames. Assign appropriate column names so the identifiers and measured values have clear meanings.",
+      "Merge ratings with user and movie information through their corresponding identifiers. This adds the attributes required for segmented analysis.",
+      "Calculate average movie ratings across user groups using pivot tables.",
+      "Count ratings per movie and restrict comparisons to sufficiently rated titles, reducing the influence of tiny samples.",
+      "Compare average rating differences and rating standard deviations to identify disagreement or variation in user preferences.",
+      "Common mistakes: Using the wrong join key, overlooking row duplication, comparing groups with very small samples and treating descriptive group differences as causal explanations.",
+      "Work application: Adapt the method to analyse game modes, levels or features across player segments while including sample sizes and uncertainty."
+    ]
+  },
+  {
+    "id": "think-stats-third-edition",
+    "title": "Think Stats — Exploratory Statistical Analysis",
+    "url": "https://github.com/AllenDowney/ThinkStats",
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "The third-edition companion repository for Think Stats, containing datasets, statistical notebooks and exercise solutions.",
+    "why_it_matters": "Connects mathematical statistics with practical data cleaning, empirical distributions, sampling and statistical interpretation.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Exploratory analysis, data validation, missing-value handling, summary statistics and distribution-based reasoning.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Jupyter Notebook"
+    ],
+    "walkthrough": [
+      "Problem: Understand how real survey data should be prepared before calculating meaningful statistics.",
+      "Data: The introductory notebook analyses pregnancy-related records from the National Survey of Family Growth.",
+      "Open the third-edition exploratory data analysis notebook in the nb directory. The soln directory contains the corresponding solutions.",
+      "Compare category frequencies against the survey codebook using value_counts. This confirms that the imported values match documented records.",
+      "Inspect birth-weight columns for special response codes, missing observations and implausible values.",
+      "Replace the documented invalid or unknown values with missing-value markers rather than treating them as actual measurements.",
+      "Convert age from hundredths of a year into years and combine the cleaned pounds and ounces columns into a consistent birth-weight measurement.",
+      "Calculate statistics from the cleaned values and compare the results with the uncleaned measurements to understand the effect of data quality.",
+      "Common mistakes: Treating survey sentinel codes as real numerical values, mixing measurement units, ignoring missingness and forgetting the population represented by the sample.",
+      "Work application: Apply codebook-based validation to event telemetry, experiment measurements and product KPI datasets."
+    ]
+  },
+  {
+    "id": "think-bayes-computational-probability",
+    "title": "Think Bayes 2 — Computational Probability and Bayesian Statistics",
+    "url": "https://github.com/AllenDowney/ThinkBayes2",
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "A practical introduction to Bayesian reasoning using Python notebooks, probability calculations and computational statistical examples.",
+    "why_it_matters": "Helps develop intuition about conditional probabilities, base rates and how conclusions change when new information becomes available.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Conditional probability, Boolean event masks, joint probability, Bayes' theorem and computational probability distributions.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Jupyter Notebook"
+    ],
+    "walkthrough": [
+      "Problem: Understand how the probability of one event changes when another event is known.",
+      "Data: Chapter 1 uses General Social Survey records containing demographic and survey-response variables.",
+      "Open the first chapter notebook through the repository's notebooks directory or its published book.",
+      "Represent events as Boolean pandas Series. Taking the mean of a valid Boolean indicator gives the observed proportion satisfying the condition.",
+      "Combine Boolean indicators to calculate joint probabilities.",
+      "Select records satisfying a conditioning event and calculate the proportion satisfying the target event.",
+      "Compare a directly calculated conditional probability with the result obtained through Bayes' theorem.",
+      "Use the law of total probability to reconstruct an event probability across mutually exclusive groups.",
+      "Common mistakes: Confusing P(A given B) with P(B given A), ignoring base rates, conditioning on an empty group and overlooking missing responses.",
+      "Work application: Compare the probability of a player returning after completing a tutorial with the unconditional return rate. Treat the observed relationship as an association unless causal identification is justified."
+    ]
+  },
+  {
+    "id": "ab-testing-experimentation-workbench",
+    "title": "A/B Testing and Experimentation Workbench",
+    "url": "https://github.com/masonsau0/AB-Testing-Experimentation",
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Advanced",
+    "type": "Case study",
+    "description": "An experimentation project with synthetic checkout data, sample-size planning, hypothesis tests, validity checks and an interactive dashboard.",
+    "why_it_matters": "Demonstrates a structured approach to analysing product experiments beyond deciding whether a p-value is below a threshold.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Statistical power, minimum detectable effects, sample-ratio mismatch, proportion tests, Welch's t-test, bootstrap confidence intervals and multiple-testing correction.",
+    "tech": [
+      "Python",
+      "NumPy",
+      "Pandas",
+      "SciPy",
+      "statsmodels",
+      "Streamlit",
+      "Jupyter Notebook"
+    ],
+    "walkthrough": [
+      "Problem: Evaluate whether a simplified checkout design improves conversion and other product metrics.",
+      "Data: The repository contains synthetic experiment records representing 10,000 users per experimental group.",
+      "Review generate_data.py and experiment_analysis.ipynb to understand the structure of the demonstration experiment.",
+      "Study required_sample_size_proportion in ab_testing.py. It estimates required participants per group using baseline conversion, relative minimum detectable effect, significance level and desired power.",
+      "Use srm_check to compare observed group sizes against the intended assignment proportions before interpreting outcomes.",
+      "Study two_proportion_ztest, which calculates conversion lift, a test statistic, a two-sided p-value and an approximate confidence interval.",
+      "Examine welch_ttest for continuous outcomes where equal group variances should not be assumed.",
+      "Study bootstrap_difference_ci, which resamples observations within each group to estimate uncertainty in the difference between group means.",
+      "Review the multiple-comparison corrections and CUPED implementation as advanced extensions.",
+      "Common mistakes: Confusing relative lift with percentage-point change, repeatedly checking results without a valid sequential design, ignoring assignment imbalance and applying normal approximations to unsuitable small or sparse samples.",
+      "Work application: Adapt the statistical workflow to synthetic randomized tests of game tutorials, reward designs or monetization features. Validate metric definitions, randomization and guardrail metrics before recommending a rollout."
+    ]
+  },
+  {
+    "id": "customer-database-sql-analysis",
+    "title": "Customer Database Analysis Using SQL",
+    "url": "https://github.com/SakshiNarad/customer-sql-analysis",
+    "topic": [
+      "SQL"
+    ],
+    "level": "Beginner",
+    "type": "Case study",
+    "description": "A small SQLite project for investigating customer purchases, repeat buying, monthly revenue and customer value.",
+    "why_it_matters": "Provides an accessible introduction to relational analytics, repeatable query execution and validating business calculations.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "SQL joins, grouped aggregations, conditional segmentation, CSV ingestion and analytical result validation.",
+    "tech": [
+      "SQL",
+      "SQLite",
+      "Python",
+      "Pandas",
+      "CSV"
+    ],
+    "walkthrough": [
+      "Problem: Understand customer purchase behaviour and identify repeat buyers and revenue trends.",
+      "Data: The repository includes synthetic CSV files containing 200 customers and 472 orders.",
+      "Open analysis.py. Its build_database function reads the two datasets with pandas and writes them into a local SQLite database.",
+      "Inspect the Customers and Orders tables to understand their relationship and distinguish customer-level records from order-level records.",
+      "Study the seven analytical queries described in the README and stored in sql/02_queries.sql, beginning with revenue and order counts by customer.",
+      "Use a left join when the analytical population should include customers without orders. Filter aggregated results to identify repeat customers.",
+      "Follow the run_queries function, which reads numbered SQL query blocks, executes them through pandas and exports results into separate CSV files.",
+      "Cross-check aggregated revenue against the source orders using an independent pandas calculation or spreadsheet pivot table.",
+      "Common mistakes: Using COUNT(*) after a left join to count purchases, excluding users without orders, joining on names instead of identifiers and assuming the automatic database loader enforces all relational constraints.",
+      "Work application: Replace the two tables with player profiles and purchase records to analyse paying users, repeat spenders and player-level revenue."
+    ]
+  },
+  {
+    "id": "sql-fintech-analytics-portfolio",
+    "title": "Fintech SQL Analytics Portfolio",
+    "url": "https://github.com/pavelszr/sql-analytics-portfolio",
+    "topic": [
+      "SQL"
+    ],
+    "level": "Intermediate",
+    "type": "Case study",
+    "description": "An analytical SQL portfolio using a seeded retail-banking dataset to demonstrate advanced queries for customer activity, segmentation and reporting.",
+    "why_it_matters": "The analytical patterns are transferable to gaming, subscription businesses, e-commerce and financial analytics.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Window functions, running totals, monthly cohort retention, CTEs, segmentation and analytical SQL dialect differences.",
+    "tech": [
+      "SQL",
+      "DuckDB",
+      "PostgreSQL"
+    ],
+    "walkthrough": [
+      "Problem: Analyse customer transactions, changes in account balances and customer retention over time.",
+      "Data: The included seeded relational dataset contains customers, accounts, transactions, cards, loans and loan payments.",
+      "Load schema/schema.sql and schema/seed.sql into DuckDB following the repository's setup instructions.",
+      "Open queries/01_running_account_balance.sql. Study how transaction amounts are accumulated independently within each account using a windowed SUM.",
+      "Inspect the timestamp and transaction-identifier ordering. A stable tie-breaker ensures deterministic results when timestamps match.",
+      "Open queries/06_cohort_retention.sql. Follow the CTE that assigns customers to signup months.",
+      "Inspect the activity CTE, which joins transactions to accounts and creates distinct active customer-month combinations.",
+      "Calculate month offsets from signup, then examine how conditional distinct counts are divided by original cohort sizes.",
+      "Common mistakes: Counting multiple transactions as multiple retained customers, overlooking entirely inactive cohorts, displaying immature retention periods as zero and interpreting cumulative transactions as a full account balance without checking opening balances.",
+      "Work application: Adapt the monthly retention structure to player installation cohorts and use running totals for virtual currency or cumulative purchase analysis."
+    ]
+  },
+  {
+    "id": "sql-observation-aware-analytics",
+    "title": "SQL Analytics Case Study — Activation and Retention",
+    "url": "https://github.com/mjeans/sql-analytics-case-study",
+    "topic": [
+      "SQL"
+    ],
+    "level": "Advanced",
+    "type": "Case study",
+    "description": "A reproducible SQL case study investigating activation, retention, support experience, performance and operational anomalies in a fictional service organization.",
+    "why_it_matters": "Demonstrates why properly defining eligibility, event windows and denominators is essential for trustworthy product metrics.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "CTEs, correlated EXISTS conditions, date arithmetic, cohort maturity, parameterized reporting and conditional aggregation.",
+    "tech": [
+      "SQL",
+      "SQLite",
+      "Python"
+    ],
+    "walkthrough": [
+      "Problem: Calculate activation and retention as of a reporting date without classifying recently acquired users as failures before they have had sufficient observation time.",
+      "Data: The repository generates synthetic service-organization records covering eight sites, 480 members, service events and support tickets.",
+      "Run the documented database-generation script and inspect the schema, metric definitions and saved reports.",
+      "Open sql/08_as_of_cohorts.sql, which implements an event-time reporting snapshot.",
+      "Study the eligible CTE. It excludes signups after the reporting cutoff and establishes independent 14-day and 45-day maturity flags.",
+      "Study the activity CTE. EXISTS conditions identify qualifying completed services without duplicating members who generate multiple events.",
+      "Examine the activation window covering days 0 through 14 and the subsequent-use window covering days 15 through 45.",
+      "Inspect the final grouped calculation, which separates eligible members, members still under observation and successful outcomes. NULLIF prevents division by zero.",
+      "Common mistakes: Treating immature users as non-retained, incorporating future events, counting duplicated events and interpreting missing feeds as zero activity. The snapshot also cannot reconstruct ingestion-time availability without arrival timestamps.",
+      "Work application: Adapt the observation-window logic to D1, D7 and D30 game retention, using a defined installation cohort, event-based activity and complete reporting windows."
+    ]
+  },
+  {
+    "id": "ml-project-inria-predictive-modeling",
+    "title": "Inria Scikit-learn MOOC",
+    "url": "https://github.com/INRIA/scikit-learn-mooc",
+    "topic": [
+      "Machine Learning",
+      "Python",
+      "Pandas",
+      "Statistics"
+    ],
+    "level": "Beginner",
+    "type": "Notebook collection",
+    "description": "A structured collection of machine learning notebooks, exercises and solutions developed for teaching predictive modeling using scikit-learn.",
+    "why_it_matters": "Learn how to construct reliable predictive models without introducing data leakage during preprocessing and validation.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Feature preprocessing, categorical encoding, numerical scaling, logistic regression, pipelines, cross-validation and model selection.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Predict whether an individual belongs to a particular income category using demographic and employment information.",
+      "Data: Use the Adult Census dataset demonstrated in the course notebooks.",
+      "Start with the predictive modeling pipeline module, particularly the lesson on combining numerical and categorical variables.",
+      "Load the dataset using pandas, remove the duplicated education-num feature and separate the class column from the input features.",
+      "Identify numerical and categorical columns using their data types because these feature types require different transformations.",
+      "Apply StandardScaler to numerical columns and OneHotEncoder to categorical columns using ColumnTransformer.",
+      "Combine the preprocessing transformer with logistic regression using a scikit-learn pipeline.",
+      "Evaluate the complete pipeline using five-fold cross-validation so that preprocessing is learned independently within each training fold.",
+      "Compare the validation results with alternative models in later course modules.",
+      "Common mistakes: Scaling the complete dataset before cross-validation, leaving the target among the features and treating categorical identifiers as continuous measurements.",
+      "Workplace application: Adapt the pipeline to predict whether a player will return to a game using historical activity, device category and acquisition features. Use only information available before the prediction date."
+    ]
+  },
+  {
+    "id": "ml-project-hands-on-housing",
+    "title": "Hands-On Machine Learning - End-to-End Housing Prediction",
+    "url": "https://github.com/ageron/handson-ml3",
+    "topic": [
+      "Machine Learning",
+      "Python",
+      "Pandas",
+      "Statistics"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "The companion notebook repository for the third edition of Hands-On Machine Learning by Aurelien Geron, including a complete regression workflow.",
+    "why_it_matters": "Demonstrates how to move from a raw dataset to an evaluated predictive model using reproducible preprocessing and model selection.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Exploratory analysis, stratified sampling, regression, feature construction, preprocessing pipelines, random forests and hyperparameter tuning.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Predict median house values for Californian districts.",
+      "Data: The California housing dataset used in the second chapter notebook.",
+      "Open 02_end_to_end_machine_learning_project.ipynb and examine the data-loading function.",
+      "Inspect the numerical and categorical columns to understand the available predictors and missing values.",
+      "Create income-based strata and split the dataset so that income groups remain reasonably represented in both subsets.",
+      "Construct additional features such as rooms per household and population per household to capture relationships that raw totals may hide.",
+      "Use median imputation, numerical scaling and one-hot encoding within a ColumnTransformer.",
+      "Train regression models including linear regression, decision trees and random forests.",
+      "Compare models using cross-validation and RMSE rather than selecting the model with the lowest training error.",
+      "Use GridSearchCV or RandomizedSearchCV to investigate suitable hyperparameters.",
+      "Evaluate the selected model on the held-out test data.",
+      "Common mistakes: Repeatedly examining the test set while tuning, skipping preprocessing for future predictions and interpreting correlation as causation.",
+      "Workplace application: Reuse the regression pipeline to predict future player spending or other continuous business outcomes from synthetic historical player data."
+    ]
+  },
+  {
+    "id": "ml-project-microsoft-music-clustering",
+    "title": "Microsoft ML for Beginners - Music Clustering",
+    "url": "https://github.com/microsoft/ML-For-Beginners",
+    "topic": [
+      "Machine Learning",
+      "Python",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "A project-based machine learning curriculum containing a K-Means clustering exercise based on Nigerian music characteristics.",
+    "why_it_matters": "Develops the skills required to discover meaningful groups within unlabeled behavioral data.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Unsupervised learning, K-Means, exploratory analysis, inertia, silhouette scores, elbow plots and cluster interpretation.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Investigate whether Nigerian songs can be grouped using their musical characteristics.",
+      "Data: The Nigerian music dataset included in the clustering lessons, containing features such as popularity, energy, danceability, acousticness and loudness.",
+      "Open the 5-Clustering directory and study the 2-K-Means lesson.",
+      "Inspect the boxplots and feature distributions to understand outliers and differences in measurement scales.",
+      "Follow the original lesson to understand K-Means and centroid-based assignments.",
+      "Fit an initial model with three clusters and inspect the resulting labels.",
+      "Calculate the silhouette score to assess how well the generated clusters are separated.",
+      "Calculate inertia for different cluster counts and examine the elbow plot.",
+      "Visualize the clusters using popularity and danceability to inspect their overlap.",
+      "Improve the original example by excluding artist_top_genre from the clustering features and scaling the numerical inputs.",
+      "Common mistakes: The original lesson includes encoded genre in its inputs and directly compares cluster numbers with genre labels. Avoid both practices when evaluating genuine unsupervised discovery because cluster identifiers are arbitrary.",
+      "Workplace application: Replace musical features with synthetic player session frequency, session duration, progression and spending indicators to develop interpretable player segments."
+    ]
+  },
+  {
+    "id": "ml-project-pytorch-neural-network-basics",
+    "title": "PyTorch Tutorials - Neural Network Training",
+    "url": "https://github.com/pytorch/tutorials",
+    "topic": [
+      "Deep Learning",
+      "Machine Learning",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "Official PyTorch tutorials covering tensors, neural networks, automatic differentiation, optimization and model evaluation.",
+    "why_it_matters": "Provides a practical understanding of the operations that occur inside a deep learning training loop.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Tensor operations, data loaders, multilayer perceptrons, cross-entropy loss, gradient descent, backpropagation and evaluation mode.",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Torchvision",
+      "NumPy"
+    ],
+    "walkthrough": [
+      "Problem: Classify clothing images into their corresponding product categories.",
+      "Data: Fashion-MNIST, loaded through Torchvision.",
+      "Open beginner_source/basics/optimization_tutorial.py and study the earlier data-loading and model-building tutorials when needed.",
+      "Load the training and test datasets and convert their images into floating-point tensors.",
+      "Use DataLoader to create batches so that the network can train on manageable groups of examples.",
+      "Study the network that flattens each 28 by 28 image and passes it through two hidden layers with 512 units each.",
+      "Understand how ReLU introduces nonlinear behavior and how the output layer produces ten class logits.",
+      "Use cross-entropy loss to measure classification error and SGD to update the network parameters.",
+      "Follow the training loop through prediction, loss calculation, backpropagation, parameter updates and gradient resetting.",
+      "Study the evaluation loop and the use of model.eval and torch.no_grad.",
+      "As an extension, create a separate validation split, add dropout and compare training and validation curves before evaluating the final model on the test set.",
+      "Common mistakes: Forgetting to reset gradients, applying softmax before CrossEntropyLoss and repeatedly tuning against test results.",
+      "Workplace application: Reuse the training loop for neural networks that classify structured behavioral data or product-related images."
+    ]
+  },
+  {
+    "id": "ml-project-pytorch-cnn-mnist",
+    "title": "PyTorch Examples - CNN Image Classification",
+    "url": "https://github.com/pytorch/examples",
+    "topic": [
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "A collection of executable PyTorch examples, including convolutional neural networks and recurrent sequence models.",
+    "why_it_matters": "Shows how to implement a complete deep learning training script with regularisation, evaluation and model saving.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Convolutional layers, pooling, dropout, image normalization, negative log-likelihood loss, learning rate scheduling and model checkpoints.",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Torchvision",
+      "CNN"
+    ],
+    "walkthrough": [
+      "Problem: Recognize handwritten digits from grayscale images.",
+      "Data: MNIST, downloaded through Torchvision using its predefined training and test subsets.",
+      "Open mnist/main.py and examine how the script accepts parameters such as batch size, learning rate, number of epochs and random seed.",
+      "Convert images into tensors and normalize their pixel values before training.",
+      "Study the two convolutional layers, which extract local image patterns.",
+      "Examine the max-pooling operation, which reduces spatial dimensions.",
+      "Understand the dropout layers and their role in reducing dependence on individual learned activations.",
+      "Flatten the extracted features and pass them through fully connected layers to produce class predictions.",
+      "Study the combination of log-softmax outputs and negative log-likelihood loss used in the example.",
+      "Train with the Adadelta optimizer and inspect how StepLR changes the learning rate after each epoch.",
+      "Study how the test function disables gradient calculation and calculates accuracy and average loss.",
+      "Experiment with a separate validation set and different dropout rates, then save the selected model parameters.",
+      "Common mistakes: Incorrect tensor dimensions, leaving dropout active during inference and reporting training accuracy as generalization performance.",
+      "Workplace application: Adapt the architecture to classify authorized game screenshots, interface states or visual quality issues."
+    ]
+  },
+  {
+    "id": "ml-project-keras-sequence-sentiment",
+    "title": "Keras Examples - Bidirectional LSTM Sentiment Classification",
+    "url": "https://github.com/keras-team/keras-io",
+    "topic": [
+      "Deep Learning",
+      "Machine Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "The source repository for Keras documentation and practical examples, including an IMDB review classifier using stacked bidirectional LSTMs.",
+    "why_it_matters": "Introduces sequence modeling techniques that can be applied to text, customer feedback and appropriately structured historical event sequences.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Word embeddings, sequence padding, LSTM architecture, binary classification, Adam optimization and neural network evaluation.",
+    "tech": [
+      "Python",
+      "Keras",
+      "NumPy",
+      "LSTM"
+    ],
+    "walkthrough": [
+      "Problem: Classify movie reviews as positive or negative.",
+      "Data: The IMDB sentiment classification dataset available through Keras.",
+      "Open examples/nlp/bidirectional_lstm_imdb.py and examine the model architecture.",
+      "Restrict the vocabulary to 20000 words so that the embedding table has a manageable size.",
+      "Pad or truncate the integer-encoded review sequences to a consistent length of 200 tokens.",
+      "Use an embedding layer to represent each word as a trainable dense vector with 128 dimensions.",
+      "Study the first bidirectional LSTM, which returns an output sequence for the next recurrent layer.",
+      "Study the second bidirectional LSTM, which produces a representation used for classification.",
+      "Use a sigmoid output and binary cross-entropy because the task has two possible labels.",
+      "Train the model using Adam and inspect its accuracy on the validation data supplied in the example.",
+      "As an extension, create separate validation and final test sets, introduce early stopping and compare the model against TF-IDF with logistic regression.",
+      "Common mistakes: Confusing padding with masking, tuning repeatedly against the supplied test subset and using future events as input when predicting earlier outcomes.",
+      "Workplace application: Adapt the sentiment classifier to public game reviews or support feedback after obtaining appropriate labels and checking performance on the new domain."
+    ]
+  },
+  {
+    "id": "nlp-sklearn-document-classification",
+    "title": "Document Classification with TF-IDF",
+    "url": "https://github.com/scikit-learn/scikit-learn",
+    "topic": [
+      "NLP",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "Study the document classification example in the official scikit-learn repository to understand traditional machine learning approaches to NLP.",
+    "why_it_matters": "Traditional text classifiers provide inexpensive and interpretable baselines for categorizing reviews, complaints and customer support tickets.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Text vectorization, TF-IDF, multiclass classification, feature interpretation, data leakage prevention and confusion matrices.",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "NumPy",
+      "Pandas",
+      "Matplotlib"
+    ],
+    "walkthrough": [
+      "Problem: Predict the topic of a document using its written content.",
+      "Data: The example uses the 20 Newsgroups dataset, which contains documents across 20 discussion categories.",
+      "Open examples/text/plot_document_classification_20newsgroups.py in the repository.",
+      "Study how fetch_20newsgroups loads separate training and testing subsets. Keeping these separate allows an honest evaluation.",
+      "Inspect the TF-IDF vectorization step. It converts documents into numerical features while reducing the influence of very common terms.",
+      "Observe how the vectorizer learns its vocabulary from training documents and transforms the test documents using that vocabulary.",
+      "Study how RidgeClassifier learns relationships between text features and category labels.",
+      "Examine the confusion matrix to identify categories that the classifier struggles to distinguish.",
+      "Compare results with and without document metadata. This demonstrates how headers and signatures can introduce misleading predictive signals.",
+      "Common mistakes: Learning TF-IDF from test data, overlooking metadata leakage and relying only on overall accuracy.",
+      "Workplace adaptation: Categorize synthetic player feedback into gameplay, performance, monetization and technical support categories."
+    ]
+  },
+  {
+    "id": "nlp-sentence-transformer-semantic-search",
+    "title": "Semantic Search with Sentence Transformers",
+    "url": "https://github.com/huggingface/sentence-transformers",
+    "topic": [
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "Learn how pretrained sentence embeddings can retrieve documents based on meaning rather than exact keyword matches.",
+    "why_it_matters": "Semantic similarity is useful for identifying duplicate feedback, related bugs, similar support tickets and relevant documents.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Sentence embeddings, cosine similarity, vector representations, semantic retrieval and top-k ranking.",
+    "tech": [
+      "Python",
+      "Sentence Transformers",
+      "PyTorch",
+      "NumPy"
+    ],
+    "walkthrough": [
+      "Problem: Retrieve relevant sentences even when the query and document use different words.",
+      "Data: The semantic search example contains a small collection of sample sentences and queries covering several subjects.",
+      "Open examples/sentence_transformer/applications/semantic-search/semantic_search.py.",
+      "Load the pretrained all-MiniLM-L6-v2 sentence embedding model.",
+      "Encode the document collection into vectors. This allows mathematical comparisons of sentence meaning.",
+      "Encode each search query using the compatible query encoding method.",
+      "Calculate similarity scores between the query vector and document vectors.",
+      "Study how torch.topk selects the highest scoring documents.",
+      "Experiment with paraphrased queries and compare their retrieved results.",
+      "Create a small labeled evaluation collection to measure whether the top results are actually relevant.",
+      "Common mistakes: Mixing embeddings from incompatible models, ignoring negation and treating similarity scores as guaranteed relevance.",
+      "Workplace adaptation: Build a search tool that helps analysts find previously reported issues in a synthetic feedback database."
+    ]
+  },
+  {
+    "id": "nlp-transformer-text-classification",
+    "title": "Fine-Tuning Transformers for Text Classification",
+    "url": "https://github.com/huggingface/transformers/tree/v4.57.0/examples/pytorch/text-classification",
+    "topic": [
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "Study the official Hugging Face text classification training example to understand how pretrained transformer models adapt to labeled NLP tasks.",
+    "why_it_matters": "Transformer classifiers can capture contextual relationships that simple keyword-based approaches may miss.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Transfer learning, transformer tokenization, supervised fine-tuning, dataset preparation, batching and model evaluation.",
+    "tech": [
+      "Python",
+      "Hugging Face Transformers",
+      "Hugging Face Datasets",
+      "PyTorch",
+      "Evaluate"
+    ],
+    "walkthrough": [
+      "Problem: Train a pretrained language model to predict labels for text classification tasks.",
+      "Data: The run_glue.py example supports GLUE benchmark tasks and compatible custom datasets. Use SST-2 for a straightforward sentiment classification experiment.",
+      "Open examples/pytorch/text-classification/run_glue.py at release tag v4.57.0 (use the GitHub branch/tag selector or the link on this card). The current main branch of the repository was restructured and no longer contains the examples/pytorch folder, so this script is only available in older release tags.",
+      "Study how the script selects the dataset and identifies the text and label columns.",
+      "Load a compatible pretrained tokenizer and sequence classification model.",
+      "Inspect the preprocessing function, including tokenization, padding and truncation. These steps produce inputs the model can process together.",
+      "Study how the script prepares separate training and validation datasets.",
+      "Follow the Trainer-based fine-tuning process and observe how model weights adapt to labeled examples.",
+      "Examine the evaluation metric selected for the chosen task.",
+      "For your own experiment, compare the fine-tuned model against a TF-IDF baseline.",
+      "Common mistakes: Incorrect label mappings, inconsistent tokenizers, overly aggressive truncation and evaluating on training examples.",
+      "Workplace adaptation: Fine-tune a classifier for sentiment or issue categories using approved and properly labeled customer feedback."
+    ]
+  },
+  {
+    "id": "nlp-promptfoo-prompt-testing",
+    "title": "Prompt Engineering and Automated Output Testing",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "topic": [
+      "LLMs",
+      "Generative AI",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "Learn to turn prompt engineering into a repeatable experiment through test cases, model configurations and output assertions.",
+    "why_it_matters": "Repeatable tests help teams detect regressions when changing prompts, model providers or application behavior.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Prompt templates, test datasets, exact-match assertions, semantic evaluation, structured output validation and prompt comparison.",
+    "tech": [
+      "Promptfoo",
+      "YAML",
+      "Node.js",
+      "Python",
+      "LLM APIs"
+    ],
+    "walkthrough": [
+      "Problem: Determine whether an LLM consistently follows instructions instead of judging a single successful response.",
+      "Data: The repository provides small test inputs and expected output conditions in its example configurations.",
+      "Open examples/simple-test/promptfooconfig.yaml.",
+      "Study the prompts section to understand how reusable instructions are supplied to models.",
+      "Inspect the providers section, which specifies the model or service being tested.",
+      "Review the test variables and assertions. They define inputs and the conditions an acceptable response must satisfy.",
+      "Study the examples for exact matching, substring checks, JSON validation and similarity-based scoring.",
+      "Configure a model you are authorized to use. Hosted model calls may require payment.",
+      "Run the evaluation workflow and inspect examples that fail individual assertions.",
+      "Compare two prompt versions using identical test cases and record their scores.",
+      "Common mistakes: Testing too few examples, exposing API keys, using weak assertions and assuming an LLM judge is always correct.",
+      "Workplace adaptation: Build regression tests for an assistant that classifies feedback or extracts information from synthetic support tickets."
+    ]
+  },
+  {
+    "id": "nlp-smollm-instruction-fine-tuning",
+    "title": "Instruction Fine-Tuning with Hugging Face Smol Course",
+    "url": "https://github.com/huggingface/smol-course",
+    "topic": [
+      "LLMs",
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Tutorial repository",
+    "description": "Follow a practical course for adapting smaller language models to instruction-following tasks using supervised fine-tuning and parameter-efficient training.",
+    "why_it_matters": "Fine-tuning can improve performance on specialized tasks when prompting alone is insufficient and suitable training data is available.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Chat templates, instruction datasets, supervised fine-tuning, LoRA, PEFT, training configuration and model comparison.",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Transformers",
+      "TRL",
+      "PEFT",
+      "Hugging Face Datasets"
+    ],
+    "walkthrough": [
+      "Problem: Adapt a pretrained language model to follow instructions in a desired format.",
+      "Data: The instruction tuning exercises use SmolTalk2 and other example instruction datasets.",
+      "Open units/en/unit1/4.md and locate the hands-on supervised fine-tuning exercises.",
+      "Study the examples comparing base and instruction-tuned model behavior.",
+      "Inspect how conversations are formatted into system, user and assistant messages using chat templates.",
+      "Load the base SmolLM3 model and its tokenizer as demonstrated in the training exercise.",
+      "Review the preparation of structured instruction examples before training. Consistent formatting helps the model learn the intended behavior.",
+      "Inspect the SFTTrainer configuration and the optional LoRA configuration.",
+      "Use a small dataset and a suitable GPU environment. The repository exercises have hardware requirements that may exceed an ordinary laptop.",
+      "Compare model responses before and after training, then extend the evaluation with a separate held-out dataset.",
+      "Common mistakes: Mixing evaluation examples into training data, using incorrect chat templates, exhausting GPU memory and trusting training loss alone.",
+      "Workplace adaptation: Experiment with adapting a small model to produce consistent, structured summaries of synthetic feedback or support requests."
+    ]
+  },
+  {
+    "id": "nlp-eleuther-language-model-evaluation",
+    "title": "Language Model Benchmarking with LM Evaluation Harness",
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+    "topic": [
+      "LLMs",
+      "NLP",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Tutorial repository",
+    "description": "Learn how to evaluate different language models on standardized benchmark tasks through a configurable evaluation framework.",
+    "why_it_matters": "Standardized evaluation helps compare models objectively before choosing one for an application.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "LLM benchmarking, zero-shot and few-shot evaluation, reproducibility, task configuration and model comparison.",
+    "tech": [
+      "Python",
+      "LM Evaluation Harness",
+      "Hugging Face Transformers",
+      "PyTorch",
+      "YAML"
+    ],
+    "walkthrough": [
+      "Problem: Compare language models using consistent evaluation tasks and scoring methods.",
+      "Data: The framework supports numerous benchmark tasks, including HellaSwag and LAMBADA.",
+      "Read the repository installation and basic usage sections.",
+      "Install the evaluation framework with the backend required for your chosen model.",
+      "Study the example commands for evaluating Hugging Face models on HellaSwag.",
+      "Open lm_eval/evaluator.py and examine the simple_evaluate function.",
+      "Observe how model selection, task names, few-shot examples, batch size and evaluation limits are configurable.",
+      "Start with a small compatible model and a limited evaluation run to check the setup.",
+      "Run the same task configuration on two models and compare their results.",
+      "Record model versions, evaluation settings and hardware information to make the experiment reproducible.",
+      "Common mistakes: Comparing different task configurations, ignoring benchmark contamination and generalizing from tiny test samples.",
+      "Workplace adaptation: Create a controlled model selection report before deciding which model to use for a text processing application."
+    ]
+  },
+  {
+    "id": "nlp-microsoft-generative-text-apps",
+    "title": "Building Generative AI Text Applications",
+    "url": "https://github.com/microsoft/generative-ai-for-beginners",
+    "topic": [
+      "Generative AI",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "Study the Microsoft Generative AI for Beginners course, focusing on its text generation application lessons and responsible AI principles.",
+    "why_it_matters": "This project introduces the practical components required to integrate text generation into a useful software application.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Text generation, model integration, API requests, prompt design, output limits, credential handling and responsible AI.",
+    "tech": [
+      "Python",
+      "OpenAI SDK",
+      "Microsoft Foundry",
+      "python-dotenv"
+    ],
+    "walkthrough": [
+      "Problem: Create an application that generates useful text from a user request.",
+      "Data: The text generation lesson uses example requests such as generating recipe suggestions from supplied ingredients.",
+      "Read 06-text-generation-apps/README.md in the repository.",
+      "Open 06-text-generation-apps/python/githubmodels-app.py.",
+      "Study how the example configures its model endpoint and authentication without hardcoding credentials.",
+      "Inspect the system and user messages passed to the model. Separating instructions from input makes requests easier to control.",
+      "Study the API call and its output token limit.",
+      "Observe how the example checks whether usable text was returned before displaying it.",
+      "Experiment with changing the input and required response format using a supported model configuration.",
+      "Read the responsible AI lesson and establish review rules for generated content.",
+      "Common mistakes: Publishing secrets, assuming generated text is factual, ignoring empty responses and overlooking API usage costs.",
+      "Workplace adaptation: Generate draft summaries or internal report narratives from approved synthetic data, with human verification before use."
+    ]
+  },
+  {
+    "id": "nlp-diffusers-image-generation",
+    "title": "Image Generation with Hugging Face Diffusers",
+    "url": "https://github.com/huggingface/diffusers",
+    "topic": [
+      "Generative AI",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "Explore pretrained diffusion models and understand how random noise is transformed into an image through repeated denoising operations.",
+    "why_it_matters": "Diffusion models are useful for original visual content prototyping and for understanding modern generative image workflows.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Diffusion models, denoising, UNet architecture, schedulers, inference steps, random seeds and image generation pipelines.",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Diffusers",
+      "Pillow",
+      "Hugging Face"
+    ],
+    "walkthrough": [
+      "Problem: Generate new images using a pretrained diffusion model.",
+      "Data: The introductory DDPM example loads a pretrained cat image model and generates an image from random noise rather than requiring a new training dataset.",
+      "Read the repository README and its introductory diffusion pipeline examples.",
+      "Open src/diffusers/pipelines/ddpm/pipeline_ddpm.py.",
+      "Study how the pipeline creates an initial random noise tensor.",
+      "Inspect the UNet prediction step, which estimates the noise-related component at each timestep.",
+      "Study how the scheduler uses the prediction to update the current noisy image.",
+      "Follow the repeated denoising loop and final conversion into a viewable image.",
+      "Experiment with different seeds and inference step counts while keeping other settings fixed.",
+      "After understanding unconditional generation, explore the text-conditioned image pipelines referenced in the README.",
+      "Common mistakes: Ignoring GPU memory constraints, failing to record seeds, confusing inference with training and overlooking model licensing.",
+      "Workplace adaptation: Prototype original generic icons or visual concepts using permitted models and review their quality before publication."
+    ]
+  },
+  {
+    "id": "nlp-nanogpt-text-generation",
+    "title": "Training a Small Text Generator with nanoGPT",
+    "url": "https://github.com/karpathy/nanoGPT",
+    "topic": [
+      "Generative AI",
+      "LLMs",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Tutorial repository",
+    "description": "Train a small GPT-style model to understand the complete workflow of autoregressive text generation from data preparation to sampling.",
+    "why_it_matters": "Implementing a small language model helps build intuition about how modern text generators learn sequences and produce new content.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Character-level tokenization, causal transformers, next-token prediction, training loops, validation loss and text sampling.",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "NumPy",
+      "tiktoken"
+    ],
+    "walkthrough": [
+      "Problem: Learn the statistical patterns in a text corpus and generate new character sequences.",
+      "Data: The quick-start example uses the Tiny Shakespeare text dataset.",
+      "Read the quick-start section and use its small character-level training configuration.",
+      "Open data/shakespeare_char/prepare.py to study the dataset preparation code.",
+      "Observe how unique characters are assigned numerical IDs and how the corpus is divided into training and validation sequences.",
+      "Study how train.bin, val.bin and vocabulary metadata are created for model training and later decoding.",
+      "Follow the README instructions for running train.py with the Shakespeare configuration.",
+      "Use the smaller CPU configuration if a suitable GPU is unavailable.",
+      "Monitor validation loss rather than assuming that a falling training loss guarantees good generation.",
+      "Use sample.py with the saved model checkpoint to generate text.",
+      "Common mistakes: Training an unnecessarily large model, mixing validation and training text, expecting factual answers from a tiny model and ignoring data permissions.",
+      "Workplace adaptation: Understand training cost, context length, sampling and quality limitations when evaluating more capable text generation systems."
+    ]
+  },
+  {
+    "id": "app-project-simple-local-rag",
+    "title": "Simple Local RAG - Document Question Answering",
+    "url": "https://github.com/mrdbourke/simple-local-rag",
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "A hands-on implementation of a local RAG pipeline that answers questions using passages retrieved from a textbook PDF.",
+    "why_it_matters": "Understanding the individual components of RAG makes it easier to debug retrieval failures and build document assistants without relying entirely on framework abstractions.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "PDF extraction, sentence chunking, local embeddings, similarity search, prompt construction and local LLM inference.",
+    "tech": [
+      "Python",
+      "PyMuPDF",
+      "spaCy",
+      "Sentence Transformers",
+      "PyTorch",
+      "Hugging Face Transformers",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Build NutriChat, a question-answering system grounded in a large nutrition textbook.",
+      "Data: The tutorial uses a PDF textbook as its knowledge base. Study the file 00-simple-local-rag.ipynb.",
+      "Extract page text using PyMuPDF and retain page metadata so retrieved evidence can be traced to the original document.",
+      "Split extracted text into sentences and group sentences into chunks to preserve useful context without exceeding model limits.",
+      "Create sentence embeddings and save them in a CSV file to avoid repeatedly embedding the same documents.",
+      "Embed an incoming question and rank document chunks using vector similarity to identify relevant passages.",
+      "Construct a prompt containing the retrieved passages and generate an answer with a local Gemma model.",
+      "Common mistakes: Ignoring GPU memory requirements, discarding page metadata, choosing excessively large chunks and treating retrieved passages as proof of answer correctness.",
+      "Workplace reuse: Replace the textbook with approved public product manuals or synthetic game documentation and evaluate answers against a curated question set."
+    ]
+  },
+  {
+    "id": "app-project-pdf-rag-langchain",
+    "title": "Simple PDF RAG with LangChain and Chroma",
+    "url": "https://github.com/t-redactyl/simple-rag-document-qa",
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "A document question-answering project presented at GOTO Amsterdam 2024 using PyCharm documentation and a configurable LangChain pipeline.",
+    "why_it_matters": "It demonstrates how document retrieval and LLM generation can be packaged into a reusable Python class.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Document loaders, character-based chunking, vector stores, retrievers, retrieval chains and source inspection.",
+    "tech": [
+      "Python",
+      "LangChain",
+      "Chroma",
+      "OpenAI API",
+      "PyPDF",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Answer technical questions using a specific software documentation PDF rather than relying solely on model training knowledge.",
+      "Data: The materials folder contains PyCharm documentation. Open notebooks/rag-pdf-qa.ipynb.",
+      "Study the PdfQA class, which separates model initialization, document loading, splitting, embedding and retrieval into individual methods.",
+      "Use PyPDFLoader and CharacterTextSplitter to prepare manageable document sections for indexing.",
+      "Create embeddings with OpenAIEmbeddings and store them in Chroma so semantically similar chunks can be found.",
+      "Configure a similarity retriever with the desired number of documents and connect it to the RetrievalQA chain.",
+      "Ask the example debugging questions and inspect the returned source documents to check whether the answer is supported.",
+      "Common mistakes: Exposing API keys, assuming a zero-overlap configuration is optimal and expecting the supplied chat history to automatically provide conversational memory.",
+      "Workplace reuse: Adapt the class into a searchable approved knowledge base with answer citations and explicit handling of unsupported questions."
+    ]
+  },
+  {
+    "id": "app-project-langchain-rag-from-scratch",
+    "title": "LangChain RAG from Scratch",
+    "url": "https://github.com/langchain-ai/rag-from-scratch",
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "A collection of notebooks explaining basic and advanced retrieval-augmented generation techniques.",
+    "why_it_matters": "Different retrieval strategies can substantially affect whether an LLM receives the evidence required to answer a question.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "RAG architecture, embeddings, vector retrieval, query decomposition, multi-query retrieval and reciprocal rank fusion.",
+    "tech": [
+      "Python",
+      "LangChain",
+      "Chroma",
+      "OpenAI API",
+      "BeautifulSoup",
+      "NumPy",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Improve question answering by retrieving relevant information from an external article.",
+      "Data: The opening notebooks load a public article about LLM-powered autonomous agents.",
+      "Start with rag_from_scratch_1_to_4.ipynb and examine how WebBaseLoader retrieves article content.",
+      "Split the article, generate embeddings and index the resulting chunks in Chroma to enable semantic search.",
+      "Study the cosine similarity demonstration to understand why some chunks are ranked above others.",
+      "Connect the retriever to a prompt, chat model and output parser to construct the baseline RAG chain.",
+      "Continue with rag_from_scratch_5_to_9.ipynb and compare multi-query retrieval, reciprocal rank fusion and question decomposition.",
+      "Common mistakes: Measuring only answer fluency, increasing retrieved context without checking relevance and ignoring duplicate retrieved documents.",
+      "Workplace reuse: Compare these retrieval approaches on public product release notes and report which method produces the highest retrieval recall and answer groundedness."
+    ]
+  },
+  {
+    "id": "app-project-langgraph-101",
+    "title": "LangGraph 101 - Practical Agent Workflows",
+    "url": "https://github.com/langchain-ai/langgraph-101",
+    "topic": [
+      "Agentic AI",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "Official learning notebooks and standalone agent implementations covering tools, state, human approval and multi-agent systems.",
+    "why_it_matters": "Stateful workflows provide clearer control over multi-step AI tasks and support more predictable execution than unconstrained prompting.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Tool calling, agent creation, state graphs, routing, middleware and human-in-the-loop workflows.",
+    "tech": [
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "Pydantic",
+      "REST APIs",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Construct assistants that can select tools and complete tasks requiring multiple actions.",
+      "Data: The examples use live weather information, simulated user preferences and example email inputs.",
+      "Open agents/101/agent.py and examine the weather, user preference and recommendation tools.",
+      "Study the tool arguments and descriptions because the language model uses them to determine which tool to call.",
+      "Inspect how create_agent combines a configured model, available tools and a system prompt.",
+      "Move to agents/email_agent/graph.py and examine the state representation, email parsing, routing and tool execution.",
+      "Trace how conditional routing determines whether the workflow continues or finishes.",
+      "Common mistakes: Ambiguous tool descriptions, unvalidated arguments, uncontrolled API calls and assuming that simulated tools represent production systems.",
+      "Workplace reuse: Create a read-only analytics assistant that retrieves approved metrics, summarizes changes and requests approval before sending reports."
+    ]
+  },
+  {
+    "id": "app-project-huggingface-agents",
+    "title": "Hugging Face Agents Course Projects",
+    "url": "https://github.com/huggingface/agents-course",
+    "topic": [
+      "Agentic AI",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "An open learning repository covering agent fundamentals, tool execution, agent frameworks and practical evaluation.",
+    "why_it_matters": "It provides a structured introduction to agent behavior before progressing to advanced libraries and workflows.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Agent action loops, custom tools, model inference, smolagents, LangGraph and agent evaluation.",
+    "tech": [
+      "Python",
+      "Hugging Face Hub",
+      "smolagents",
+      "LangGraph",
+      "LlamaIndex",
+      "Gradio"
+    ],
+    "walkthrough": [
+      "Problem: Teach an LLM to perform external actions and incorporate tool results into its responses.",
+      "Data: Unit 1 uses example weather requests, tool inputs and generated model responses rather than a fixed training dataset.",
+      "Read units/en/unit1/dummy-agent-library.mdx to understand the basic action and observation mechanism.",
+      "Inspect the example weather function and see how a simple tool provides information unavailable to the model directly.",
+      "Study units/en/unit1/tutorial.mdx and its custom tool definitions with typed arguments and return values.",
+      "Combine tools with CodeAgent and a configured inference model to create the Alfred assistant.",
+      "Experiment with custom questions and inspect whether the agent calls the appropriate tools.",
+      "Common mistakes: Misconfigured access tokens, incomplete tool descriptions, excessive execution steps and trusting generated code without appropriate isolation.",
+      "Workplace reuse: Replace demonstration tools with safe functions for checking CSV schemas, retrieving public metrics and generating small analytical summaries."
+    ]
+  },
+  {
+    "id": "app-project-smolagents-tools",
+    "title": "Hugging Face smolagents - Multi-Tool Assistant",
+    "url": "https://github.com/huggingface/smolagents",
+    "topic": [
+      "Agentic AI",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "An AI agent library containing practical examples of assistants that interact with external tools and models.",
+    "why_it_matters": "Learning tool integration helps analysts build assistants that obtain and process information instead of producing unsupported guesses.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Code agents, custom tools, external APIs, tool selection and execution isolation.",
+    "tech": [
+      "Python",
+      "smolagents",
+      "Hugging Face Inference",
+      "Requests",
+      "REST APIs"
+    ],
+    "walkthrough": [
+      "Problem: Build an assistant capable of choosing among multiple information retrieval and utility functions.",
+      "Data: The examples use responses from external services such as weather, currency and Wikipedia APIs.",
+      "Read the repository quick-start example to understand how CodeAgent receives a model and a set of tools.",
+      "Open examples/multiple_tools.py and inspect how functions are exposed through the tool decorator.",
+      "Study the weather, currency conversion and Wikipedia search functions to understand their parameters and returned observations.",
+      "Examine how model-generated actions can combine available tools to solve a user request.",
+      "Test one tool at a time before attempting requests that require multiple actions.",
+      "Common mistakes: Missing API credentials, weak exception handling, untrusted tool outputs and unrestricted code execution.",
+      "Workplace reuse: Build a sandboxed data-analysis assistant restricted to explicitly approved read-only data sources and calculation tools."
+    ]
+  },
+  {
+    "id": "app-project-mlops-zoomcamp",
+    "title": "MLOps Zoomcamp - End-to-End Taxi Duration Prediction",
+    "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+    "topic": [
+      "MLOps",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "A practical MLOps course covering model training, experiment tracking, orchestration, deployment and monitoring.",
+    "why_it_matters": "It illustrates the complete lifecycle of a predictive model beyond the initial training notebook.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "MLflow tracking, model registration, inference services, workflow orchestration, monitoring and reproducible machine learning.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "MLflow",
+      "XGBoost",
+      "Flask",
+      "Docker",
+      "Evidently"
+    ],
+    "walkthrough": [
+      "Problem: Predict taxi journey duration and manage the resulting model as a deployable service.",
+      "Data: New York City taxi trip records, including pickup and drop-off information.",
+      "Open 02-experiment-tracking/duration-prediction.ipynb and inspect the January and February taxi datasets used for training and validation.",
+      "Transform categorical location information using DictVectorizer and train regression models.",
+      "Log parameters, RMSE and model artifacts using MLflow so different experiments can be compared and reproduced.",
+      "Study 04-deployment/web-service/predict.py to see how a saved model and vectorizer are loaded into a Flask service.",
+      "Use the accompanying test.py to submit an example prediction request and check the response.",
+      "Explore later course modules for orchestration, monitoring and automated testing.",
+      "Common mistakes: Inconsistent training and serving features, incorrect model versions, missing experiment metadata and leakage between time periods.",
+      "Workplace reuse: Adapt this lifecycle to approved synthetic player churn or revenue prediction models with scheduled scoring and performance monitoring."
+    ]
+  },
+  {
+    "id": "app-project-ml-zoomcamp-deployment",
+    "title": "Machine Learning Zoomcamp - Customer Churn Deployment",
+    "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+    "topic": [
+      "MLOps",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Tutorial repository",
+    "description": "A machine learning engineering course with a deployment module that converts customer churn models into prediction APIs.",
+    "why_it_matters": "Deployment skills help data scientists make trained models accessible to other applications through consistent interfaces.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Classification pipelines, model serialization, request validation, REST APIs and containerized inference.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "Flask",
+      "FastAPI",
+      "Pydantic",
+      "Docker"
+    ],
+    "walkthrough": [
+      "Problem: Predict whether a telecommunications customer is likely to churn and expose the prediction through a web service.",
+      "Data: Customer records containing subscription details, service usage, charges, tenure and churn outcomes.",
+      "Open 05-deployment/code/train.py and examine how customer features are prepared and transformed.",
+      "Study logistic regression training and cross-validation using ROC-AUC to evaluate classification quality.",
+      "Inspect how DictVectorizer and the trained model are serialized for reuse during inference.",
+      "Open 05-deployment/code/predict.py to understand the basic Flask prediction endpoint.",
+      "Compare that implementation with 05-deployment/workshop/predict.py, which defines typed FastAPI request and response models.",
+      "Send sample requests and check that churn probabilities and classification outputs are returned consistently.",
+      "Common mistakes: Loading untrusted pickle files, inconsistent input encoding, missing request validation and choosing a classification threshold without considering business costs.",
+      "Workplace reuse: Develop a player churn scoring service that validates feature inputs and returns a model version together with a risk probability."
+    ]
+  },
+  {
+    "id": "app-project-made-with-ml",
+    "title": "Made With ML - Production Machine Learning System",
+    "url": "https://github.com/GokuMohandas/Made-With-ML",
+    "topic": [
+      "MLOps",
+      "Python",
+      "LLMs"
+    ],
+    "level": "Advanced",
+    "type": "Tutorial repository",
+    "description": "A production-oriented machine learning project covering data preparation, training, testing, tracking, serving and distributed workloads.",
+    "why_it_matters": "It demonstrates how engineering practices make machine learning systems maintainable, testable and scalable.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Modular ML code, stratified splitting, text classification, distributed training, experiment tracking and model serving.",
+    "tech": [
+      "Python",
+      "Ray",
+      "PyTorch",
+      "Hugging Face Transformers",
+      "MLflow",
+      "FastAPI",
+      "Ray Serve",
+      "GitHub Actions"
+    ],
+    "walkthrough": [
+      "Problem: Develop and operate a machine learning system that classifies project descriptions into relevant categories.",
+      "Data: Project titles, descriptions and associated category tags.",
+      "Study madewithml/data.py to understand data loading, text cleaning, tokenization and stratified splitting.",
+      "Examine the CustomPreprocessor implementation to see how consistent transformations are applied across datasets.",
+      "Open madewithml/train.py and trace the training and evaluation loops for the text classification model.",
+      "Inspect the MLflow integration and Ray training configuration to understand tracked and distributed training runs.",
+      "Study madewithml/serve.py, where Ray Serve and FastAPI expose evaluation and inference endpoints.",
+      "Review the repository testing and CI/CD structure to understand how changes can be checked before deployment.",
+      "Common mistakes: Introducing preprocessing leakage, using more infrastructure than necessary for small datasets and ignoring compatibility between model artifacts and serving environments.",
+      "Workplace reuse: Adapt a simplified version of the architecture to classify customer support tickets or public game reviews and deploy the classifier with automated checks."
+    ]
+  },
+  {
+    "id": "app-project-nixtla-statsforecast",
+    "title": "StatsForecast - Statistical Forecasting in Python",
+    "url": "https://github.com/Nixtla/statsforecast",
+    "topic": [
+      "Time Series",
+      "Forecasting",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Tutorial repository",
+    "description": "A statistical forecasting library with executable examples for automatic ARIMA, exponential smoothing and benchmark forecasting models.",
+    "why_it_matters": "Reliable statistical baselines are important for deciding whether more complicated forecasting models provide meaningful improvements.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Time series formatting, automatic ARIMA, seasonal patterns, statistical baselines and prediction intervals.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "StatsForecast"
+    ],
+    "walkthrough": [
+      "Problem: Forecast future observations from historical time series.",
+      "Data: The README quick-start uses the built-in monthly AirPassengers dataset.",
+      "Inspect python/statsforecast/utils.py to understand how AirPassengersDF stores series identifiers, dates and target values.",
+      "Run the README example using AutoARIMA with a seasonal period of 12 to represent annual seasonality in monthly observations.",
+      "Fit the model and generate a 12-month forecast with a 95 percent prediction interval.",
+      "As a practice extension, hold out the last 12 observations and compare AutoARIMA against a seasonal naive baseline.",
+      "Measure forecast errors and examine whether the prediction intervals provide useful coverage.",
+      "Common mistakes: Specifying the wrong data frequency, selecting an incorrect seasonal length and evaluating forecasts against data used during training.",
+      "Workplace reuse: Forecast daily game activity or revenue for multiple regions using consistent identifiers and rolling backtests."
+    ]
+  },
+  {
+    "id": "app-project-time-series-book",
+    "title": "Time Series Forecasting in Python - Book Notebooks",
+    "url": "https://github.com/marcopeix/TimeSeriesForecastingInPython",
+    "topic": [
+      "Time Series",
+      "Forecasting",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "Companion notebooks for a practical forecasting book covering statistical methods and deep learning using real datasets.",
+    "why_it_matters": "The notebooks connect mathematical time series concepts with implemented forecasting models and evaluation procedures.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Stationarity, random walks, decomposition, ARMA models, residual diagnostics and rolling forecasts.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "statsmodels",
+      "Scikit-learn",
+      "Matplotlib",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Understand how time-dependent observations behave and build forecasts that reflect their statistical structure.",
+      "Data: Chapter 3 uses historical Google stock prices, while Chapter 6 includes bandwidth observations.",
+      "Open CH03/CH03.ipynb and study the simulated stationary and non-stationary processes.",
+      "Apply decomposition, autocorrelation analysis and stationarity tests to investigate underlying time series behavior.",
+      "Examine the chronological training and testing split used in the chapter.",
+      "Move to CH06/CH06.ipynb and inspect the ARMA order selection procedure implemented with SARIMAX.",
+      "Study rolling_forecast and the residual diagnostic plots to understand out-of-sample evaluation and model adequacy.",
+      "Common mistakes: Confusing random walks with predictable trends, selecting orders using test data and failing to reverse differencing when comparing forecasts with original observations.",
+      "Workplace reuse: Apply the same diagnostics and rolling forecasting procedures to historical game activity or subscription demand."
+    ]
+  },
+  {
+    "id": "app-project-air-pollution-forecasting",
+    "title": "Time Series Forecasting with Python - Air Pollution Case Study",
+    "url": "https://github.com/jiwidi/time-series-forecasting-with-python",
+    "topic": [
+      "Time Series",
+      "Forecasting",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Notebook collection",
+    "description": "A real-world forecasting tutorial comparing statistical, machine learning and deep learning models on air pollution data.",
+    "why_it_matters": "A common forecasting task is determining whether additional features or complex models improve accuracy compared with simpler approaches.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Time series preprocessing, trend removal, differencing, model comparison, walk-forward prediction and error metrics.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "statsmodels",
+      "Scikit-learn",
+      "XGBoost",
+      "LightGBM",
+      "TensorFlow",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Predict future air pollution measurements using historical pollution and weather observations.",
+      "Data: The repository uses a processed Beijing air pollution dataset and provides a dataset preparation script.",
+      "Start with 01-Analysis&transforms.ipynb and inspect timestamp parsing, plots, trend estimation and stationarity analysis.",
+      "Explore differencing and autocorrelation plots to understand how transformations change the time series.",
+      "Open 02-Forecasting_models.ipynb and examine how observations are split according to a date cutoff.",
+      "Study walk-forward statistical forecasts and compare them with machine learning approaches.",
+      "Inspect utils/metrics.py and the results notebook to understand error calculations and comparisons.",
+      "Common mistakes: Using weather observations unavailable at forecast time, random train-test splitting and relying on deprecated library imports without checking compatible versions.",
+      "Workplace reuse: Compare univariate and feature-based forecasts of daily game activity, using known future calendar events but excluding unavailable future information."
+    ]
+  },
+  {
+    "id": "app-project-cookie-cats-experiment",
+    "title": "Cookie Cats - Mobile Game A/B Testing and User Segmentation",
+    "url": "https://github.com/MUSERC/Cookie-Cats-ABtesting",
+    "topic": [
+      "Experimentation",
+      "A/B Testing",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Case study",
+    "description": "An analysis of a mobile game experiment testing the effect of progression gate placement on player retention.",
+    "why_it_matters": "This case directly demonstrates the statistical and business reasoning needed for gaming product analytics.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Retention analysis, two-proportion testing, chi-square testing, power analysis, segmentation and experiment interpretation.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SciPy",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Determine whether moving the first progression gate from level 30 to level 40 affects player retention.",
+      "Data: The public Cookie Cats dataset contains 90189 player records with assignment groups, game rounds and Day 1 and Day 7 retention indicators.",
+      "Open a-b-test-and-user-segmentation.ipynb and inspect dataset loading and initial quality checks.",
+      "Separate the gate_30 and gate_40 groups and calculate retention proportions for each.",
+      "Examine the notebook implementations of two-proportion z-tests and chi-square tests to compare retention outcomes.",
+      "Study the power analysis and segmentation sections, including categories based on game rounds and retention behavior.",
+      "Improve the original analysis by adding an SRM check, confidence intervals and an independently defined minimum detectable effect.",
+      "Common mistakes: Treating achieved power as prospective power, ignoring assignment imbalance and interpreting post-treatment engagement segments as causal explanations.",
+      "Workplace reuse: Develop a trustworthy experiment report template that combines assignment validation, retention lift, uncertainty, guardrails and a launch recommendation."
+    ]
+  },
+  {
+    "id": "app-project-causal-inference-handbook",
+    "title": "Causal Inference for the Brave and True",
+    "url": "https://github.com/matheusfacure/python-causality-handbook",
+    "topic": [
+      "Experimentation",
+      "A/B Testing",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Notebook collection",
+    "description": "A Python-based causal inference handbook covering randomized experiments, confounding, impact estimation and quasi-experimental methods.",
+    "why_it_matters": "Not every product change can be randomized, so analysts need methods for investigating impact while making causal assumptions explicit.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Randomized experiments, causal graphs, regression adjustment, matching, propensity scores and difference-in-differences.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "statsmodels",
+      "Matplotlib",
+      "Seaborn",
+      "Jupyter"
+    ],
+    "walkthrough": [
+      "Problem: Estimate the effect of an intervention rather than simply predicting its outcome.",
+      "Data: The randomized experiments chapter uses online classroom data, and the difference-in-differences chapter uses billboard impact data.",
+      "Open causal-inference-for-the-brave-and-true/02-Randomised-Experiments.ipynb and examine how class formats are constructed and grouped to compare outcomes.",
+      "Understand why randomized assignment can help isolate treatment effects from confounding factors.",
+      "Open causal-inference-for-the-brave-and-true/13-Difference-in-Differences.ipynb and inspect the location and time-period indicators in the billboard dataset.",
+      "Calculate the change in outcomes for treated and comparison locations and subtract the two changes.",
+      "Study the regression with a treatment-by-period interaction and compare it with the manually calculated estimate.",
+      "Inspect pre-intervention trends and understand why parallel trends is an assumption rather than a guaranteed property.",
+      "Common mistakes: Controlling for treatment consequences, overlooking spillovers and interpreting observational regression coefficients as automatically causal.",
+      "Workplace reuse: Evaluate a staged regional game feature rollout using comparable regions, pre-period metrics and explicit causal assumptions."
+    ]
+  },
+  {
+    "id": "app-project-dowhy-causal-analysis",
+    "title": "DoWhy - Causal Effect Estimation and Refutation",
+    "url": "https://github.com/py-why/dowhy",
+    "topic": [
+      "Experimentation",
+      "A/B Testing",
+      "Python"
+    ],
+    "level": "Advanced",
+    "type": "Tutorial repository",
+    "description": "A causal inference library that separates causal modeling, identification, estimation and robustness checks.",
+    "why_it_matters": "It helps analysts document assumptions and investigate whether estimated product effects are sensitive to alternative explanations.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "teaches": "Directed causal graphs, treatment effect identification, backdoor adjustment, effect estimation and refutation.",
+    "tech": [
+      "Python",
+      "DoWhy",
+      "Pandas",
+      "NumPy",
+      "NetworkX",
+      "statsmodels"
+    ],
+    "walkthrough": [
+      "Problem: Estimate the causal effect of a treatment when confounding variables may influence both treatment assignment and outcomes.",
+      "Data: Start with the synthetic linear dataset generated by the repository README example.",
+      "Construct a CausalModel with explicitly defined treatment, outcome and causal relationships.",
+      "Use identify_effect to determine an estimand justified by the specified causal graph.",
+      "Apply an appropriate estimation method and compare the estimated effect against the known synthetic effect.",
+      "Study example_parallel_refutation.py for illustrative examples of placebo, bootstrap, subset and common-cause robustness checks.",
+      "Run supported refutation procedures on an actual causal model rather than expecting the illustrative script itself to execute the printed examples.",
+      "Common mistakes: Assuming the causal graph is correct without justification, controlling for colliders and interpreting successful refutation tests as proof of causality.",
+      "Workplace reuse: Investigate observational questions such as whether an optional onboarding program improves retention after adjusting for relevant pre-treatment player characteristics."
+    ]
+  }
+]

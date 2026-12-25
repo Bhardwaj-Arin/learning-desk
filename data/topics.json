@@ -1,0 +1,950 @@
+[
+  {
+    "id": "foundation-python-sql",
+    "title": "Python, pandas & SQL foundations",
+    "url": "https://docs.python.org/3/tutorial/",
+    "topic": [
+      "Python",
+      "Pandas",
+      "SQL"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Start with Python functions and data structures; then manipulate tabular data and query a relational database.",
+    "why_it_matters": "Reliable data preparation is the first step of every analytics and machine-learning project.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 1,
+    "practice": "Analyze synthetic game sessions with pandas, then reproduce daily active users and revenue by day in SQL.",
+    "learning_steps": [
+      "Practice lists, dictionaries, functions, loops and exceptions.",
+      "Load CSVs; inspect nulls, dtypes and duplicate records.",
+      "Use groupby, merge and pivot tables.",
+      "Write SELECT, GROUP BY, JOIN, CTE and window-function queries."
+    ],
+    "resources": [
+      {
+        "title": "pandas introductory tutorials",
+        "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "SQLBolt interactive lessons",
+        "url": "https://sqlbolt.com/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "foundation-stats",
+    "title": "Statistics & experimentation",
+    "url": "https://www.openintro.org/book/os/",
+    "topic": [
+      "Statistics",
+      "Experimentation",
+      "A/B Testing"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Refresh probability, sampling, confidence intervals and hypothesis tests, then connect them to experimental design.",
+    "why_it_matters": "Your mathematics and statistics background becomes a practical advantage when interpreting product metrics.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 2,
+    "practice": "Simulate a two-arm experiment; estimate a difference in retention with a confidence interval and check sample allocation.",
+    "learning_steps": [
+      "Review distributions, expectation, variance and sampling.",
+      "Distinguish correlation, uncertainty and causal effects.",
+      "Plan a primary metric, guardrails and sample size before testing.",
+      "Check sample-ratio mismatch and interpret effect size, not only p-values."
+    ],
+    "resources": [
+      {
+        "title": "NIST exploratory data analysis handbook",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Microsoft Research Experimentation Platform",
+        "url": "https://www.microsoft.com/en-us/research/group/experimentation-platform-exp/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "foundation-ml",
+    "title": "Machine learning & time series",
+    "url": "https://scikit-learn.org/stable/getting_started.html",
+    "topic": [
+      "Machine Learning",
+      "Time Series",
+      "Forecasting"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Build supervised learning baselines, avoid leakage, evaluate models and learn chronological validation for forecasting.",
+    "why_it_matters": "Model evaluation and transparent baselines turn statistical knowledge into useful predictions.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 3,
+    "practice": "Train a churn classifier and a weekly active-user forecasting baseline using separate chronological holdout periods.",
+    "learning_steps": [
+      "Build regression and classification baselines with train/test splits.",
+      "Use preprocessing pipelines and cross-validation.",
+      "Compare precision, recall, calibration and business cost.",
+      "Learn trend, seasonality, lag features and rolling-origin backtests."
+    ],
+    "resources": [
+      {
+        "title": "statsmodels time-series analysis",
+        "url": "https://www.statsmodels.org/stable/tsa.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "foundation-neural",
+    "title": "Deep learning, NLP & LLMs",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+    "topic": [
+      "Deep Learning",
+      "NLP",
+      "LLMs",
+      "Generative AI"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Learn tensors, optimization and neural networks; then explore tokenization, embeddings, attention and language-model evaluation.",
+    "why_it_matters": "Understanding the underlying models helps you choose and evaluate AI systems rather than just prompting them.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 4,
+    "practice": "Train a small text classifier and evaluate a pretrained language model on a small, labeled text dataset.",
+    "learning_steps": [
+      "Practice tensors, autograd and training loops.",
+      "Learn tokenization and text embeddings.",
+      "Explore attention, transformers and pretrained models.",
+      "Evaluate generations for accuracy, safety, and cost."
+    ],
+    "resources": [
+      {
+        "title": "Hugging Face LLM Course",
+        "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "foundation-applied-ai",
+    "title": "RAG, agentic AI & MLOps",
+    "url": "https://huggingface.co/learn/cookbook/en/rag_evaluation",
+    "topic": [
+      "RAG",
+      "Agentic AI",
+      "MLOps",
+      "Generative AI"
+    ],
+    "level": "Advanced",
+    "type": "Learning path",
+    "description": "Move from isolated notebooks to retrieval-augmented generation, tool-using agents, experiment tracking and reproducible model workflows.",
+    "why_it_matters": "Reliable applied AI requires evidence-based outputs, evaluation, monitoring and operational discipline.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 5,
+    "practice": "Build a tiny FAQ retrieval app with citations, compare retrieval quality, and track experiments.",
+    "learning_steps": [
+      "Create chunks and embeddings; retrieve relevant passages.",
+      "Measure retrieval recall and whether answers cite evidence.",
+      "Design bounded agent tools and require approval for consequential actions.",
+      "Log versions, metrics and artifacts; plan drift monitoring and rollback."
+    ],
+    "resources": [
+      {
+        "title": "Hugging Face Agents Course",
+        "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "MLflow documentation",
+        "url": "https://mlflow.org/docs/latest/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "python-numpy-pandas-foundations",
+    "title": "Python for Data Science: NumPy and pandas",
+    "url": null,
+    "topic": [
+      "Python",
+      "NumPy",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Learn numerical computing with NumPy and practical data manipulation, cleaning, transformation and exploratory analysis with pandas.",
+    "why_it_matters": "These libraries are fundamental to data science and product analytics. They help you process large datasets, investigate player behaviour, calculate business metrics and automate repetitive analytical tasks.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 1,
+    "practice": "Task 1: Create a NumPy matrix representing 100 players and their activity over seven days. Calculate player totals, daily averages and standard deviations. Task 2: Clean a synthetic transactions dataset containing duplicates, missing values, invalid prices and inconsistent timestamps. Task 3: Merge player profiles with session records and calculate daily active users, average session duration and revenue per user by acquisition channel.",
+    "learning_steps": [
+      "Prerequisites: Python variables, loops, functions, lists, dictionaries, conditional statements and basic file handling.",
+      "Learn NumPy arrays, dimensions, shapes and data types.",
+      "Practise array indexing, slicing, reshaping and Boolean masking.",
+      "Understand broadcasting, vectorization and aggregation along different axes.",
+      "Learn NumPy random number generation and reproducible simulations.",
+      "Understand pandas Series, DataFrames and indexes.",
+      "Read and export CSV, JSON and Excel data.",
+      "Practise filtering, sorting, column selection and conditional transformations.",
+      "Handle missing values, duplicates, incorrect data types and inconsistent categories.",
+      "Learn groupby, agg, transform, value_counts and pivot_table.",
+      "Combine datasets using merge, join and concat.",
+      "Understand join cardinality and validate row counts after merging.",
+      "Learn datetime operations, resampling, rolling averages and time-series grouping.",
+      "Complete an exploratory data analysis project and document actionable findings."
+    ],
+    "resources": [
+      {
+        "title": "CampusX — NumPy YouTube Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_Rmvb-ToL3RQ_bwxG4_ND-0-DT",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "CampusX — Pandas YouTube Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvbR85fgbfVRKOiMokUKVupy",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Official pandas Getting Started Tutorials",
+        "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "W3resource — pandas Exercises and Solutions",
+        "url": "https://www.w3resource.com/python-exercises/pandas/index.php",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "statistics-probability-foundations",
+    "title": "Statistics and Probability for Data Science",
+    "url": null,
+    "topic": [
+      "Statistics",
+      "Probability"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Learn to summarize data, model uncertainty, understand probability distributions, estimate population parameters and make statistically supported decisions.",
+    "why_it_matters": "Statistics helps distinguish meaningful product changes from random variation. It is particularly important for interpreting A/B tests, retention changes, player behaviour and business performance.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 2,
+    "practice": "Task 1: Simulate 10,000 independent Bernoulli trials and compare the empirical probability with the theoretical probability. Task 2: Calculate a bootstrap 95% confidence interval for average session duration using synthetic player data. Task 3: Analyse a randomized experiment comparing two tutorial designs, reporting conversion rates, absolute lift, relative lift, confidence intervals and an appropriate hypothesis test.",
+    "learning_steps": [
+      "Prerequisites: Basic algebra, summation notation, percentages and elementary Python.",
+      "Understand populations, samples, variables and sampling methods.",
+      "Learn descriptive statistics: mean, median, mode, variance, standard deviation, percentiles and interquartile range.",
+      "Understand skewness, outliers, covariance and correlation.",
+      "Learn probability rules, conditional probability, independence and Bayes' theorem.",
+      "Study random variables, expectation and variance.",
+      "Understand Bernoulli, binomial, Poisson, normal and exponential distributions.",
+      "Distinguish probability mass functions, probability density functions and cumulative distribution functions.",
+      "Understand the law of large numbers and central limit theorem through simulations.",
+      "Study sampling distributions, standard errors and estimation.",
+      "Construct and interpret confidence intervals.",
+      "Learn hypothesis testing, p-values, Type I and Type II errors and statistical power.",
+      "Understand z-tests, t-tests, chi-square tests and their assumptions.",
+      "Learn bootstrap resampling and permutation tests.",
+      "Apply statistical inference to controlled experiments while distinguishing statistical significance from practical significance."
+    ],
+    "resources": [
+      {
+        "title": "CampusX — Probability Basics (ML Roadmap 2022)",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvYNbPMB6ofVLRCcTPUAftdY",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "CampusX — Advance Statistics (ML Roadmap 2022)",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_Rmvbe9wDJGXc28KKr6lp5Jn2g",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Official SciPy Statistical Computing Tutorial",
+        "url": "https://docs.scipy.org/doc/scipy/tutorial/stats.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "DataLemur — Statistics and Probability Practice Questions",
+        "url": "https://datalemur.com/questions",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "sql-analytics-foundations",
+    "title": "SQL for Data and Product Analytics",
+    "url": null,
+    "topic": [
+      "SQL"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Learn to extract, combine, aggregate and analyse relational data using SQL, progressing from basic queries to analytical window functions, retention and funnel analysis.",
+    "why_it_matters": "SQL is a core skill for product analysts because business data is frequently stored in relational databases and analytical warehouses. It enables reproducible calculations of engagement, monetization and customer behaviour metrics.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 1,
+    "practice": "Task 1: Join synthetic player and purchase tables to calculate total revenue, paying users, ARPU and ARPPU without duplicating purchases. Task 2: Use CTEs and window functions to calculate daily active users, a seven-day moving average and day-over-day growth. Task 3: Build a day-1, day-7 and day-30 retention report by installation cohort and acquisition channel, excluding cohorts with incomplete observation windows.",
+    "learning_steps": [
+      "Prerequisites: Basic understanding of tables, rows, columns, percentages and arithmetic.",
+      "Understand relational databases, primary keys, foreign keys and table grain.",
+      "Learn SELECT, DISTINCT, WHERE, ORDER BY and LIMIT.",
+      "Practise COUNT, SUM, AVG, MIN, MAX, GROUP BY and HAVING.",
+      "Learn INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN where supported.",
+      "Understand NULL handling, COALESCE and CASE expressions.",
+      "Practise subqueries, EXISTS and common table expressions.",
+      "Learn UNION, UNION ALL and conditional aggregation.",
+      "Understand date operations, timestamp conversion and time-zone consistency.",
+      "Learn ROW_NUMBER, RANK, DENSE_RANK, LAG and LEAD.",
+      "Practise running totals, rolling averages and window frames.",
+      "Calculate product metrics using distinct users and appropriate denominators.",
+      "Build cohort retention, conversion funnels and customer segmentation queries.",
+      "Identify duplicate amplification, missing records and incorrect joins.",
+      "Learn basic query optimization and how to inspect execution plans.",
+      "Complete a reproducible SQL case study with business recommendations."
+    ],
+    "resources": [
+      {
+        "title": "CampusX — SQL for Data Science YouTube Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvYun1_5r9Fb4eQigioPB7yn",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Official PostgreSQL SQL Tutorial",
+        "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "SQLBolt — Interactive SQL Lessons and Exercises",
+        "url": "https://sqlbolt.com/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "DataLemur — SQL Analytics Interview Practice",
+        "url": "https://datalemur.com/questions",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "ml-classical-machine-learning",
+    "title": "Machine Learning",
+    "url": "https://scikit-learn.org/stable/user_guide.html",
+    "topic": [
+      "Machine Learning",
+      "Statistics",
+      "Python",
+      "Pandas"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Learn supervised learning, unsupervised learning, feature engineering, model evaluation and hyperparameter tuning using Python and scikit-learn.",
+    "why_it_matters": "Machine learning helps businesses predict customer churn, identify behavioral segments, forecast outcomes and make data-driven decisions.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 3,
+    "practice": "Task 1: Compare logistic regression, decision trees and random forests on a classification dataset using precision, recall and ROC-AUC. Task 2: Build a preprocessing pipeline with missing value treatment, categorical encoding and feature scaling for a regression problem. Task 3: Segment synthetic mobile game players using K-Means and DBSCAN, then interpret their behavioral differences.",
+    "learning_steps": [
+      "Prerequisites: Python, NumPy, pandas, descriptive statistics, probability, linear algebra and basic differentiation.",
+      "Understand supervised and unsupervised learning, features, targets, training data and inference.",
+      "Learn exploratory data analysis, missing value treatment and outlier handling.",
+      "Study feature scaling, categorical encoding, feature construction and feature selection.",
+      "Implement linear regression, multiple regression, Ridge and Lasso regression.",
+      "Understand logistic regression, K-nearest neighbors, naive Bayes and support vector machines.",
+      "Learn decision trees, random forests and gradient boosting.",
+      "Understand train-validation-test splits, cross-validation, overfitting, underfitting and data leakage.",
+      "Study MAE, RMSE, R-squared, accuracy, precision, recall, F1-score, PR-AUC and ROC-AUC.",
+      "Learn K-Means, hierarchical clustering, DBSCAN and principal component analysis.",
+      "Build scikit-learn pipelines and perform hyperparameter tuning.",
+      "Interpret model predictions, assess feature importance and communicate business recommendations."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - 100 Days of Machine Learning",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Scikit-learn Official User Guide",
+        "url": "https://scikit-learn.org/stable/user_guide.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Google Machine Learning Crash Course",
+        "url": "https://developers.google.com/machine-learning/crash-course",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Inria Scikit-learn MOOC - Interactive Exercises and Solutions",
+        "url": "https://inria.github.io/scikit-learn-mooc/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "ml-deep-learning-foundations",
+    "title": "Deep Learning",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+    "topic": [
+      "Deep Learning",
+      "Machine Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Learn artificial neural networks, convolutional neural networks, recurrent neural networks, LSTMs, GRUs, backpropagation, optimization and regularisation.",
+    "why_it_matters": "Deep learning enables models to learn complex patterns from images, text and sequential data, supporting applications such as image classification, sentiment analysis and player behavior prediction.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 4,
+    "practice": "Task 1: Train a multilayer neural network on Fashion-MNIST and compare learning curves with and without dropout. Task 2: Build a CNN for CIFAR-10 and compare its performance with a fully connected network. Task 3: Train an LSTM on synthetic player activity sequences to predict future activity and compare it with a simple baseline.",
+    "learning_steps": [
+      "Prerequisites: Python, NumPy, basic machine learning, probability, matrix operations, calculus and gradient descent.",
+      "Understand perceptrons, neurons, weights, biases and activation functions.",
+      "Learn forward propagation, loss functions, backpropagation and automatic differentiation.",
+      "Build multilayer neural networks using PyTorch or Keras.",
+      "Understand mini-batch training, epochs, learning rates, SGD and Adam.",
+      "Study weight initialization, vanishing gradients and exploding gradients.",
+      "Learn L1 and L2 regularisation, weight decay, dropout, batch normalization and early stopping.",
+      "Understand convolution, filters, padding, stride and pooling.",
+      "Train CNNs for image classification and experiment with data augmentation.",
+      "Study recurrent neural networks, LSTMs and GRUs for sequential data.",
+      "Learn sequence padding, masking and chronological validation for forecasting.",
+      "Explore transfer learning and compare deep learning models with simpler baselines.",
+      "Evaluate learning curves, inspect prediction errors and save trained models."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - 100 Days of Deep Learning",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvYuZauWaPlRTC54KxSNLtNn",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "PyTorch Official Tutorials - Learn the Basics",
+        "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Fast.ai - Practical Deep Learning for Coders",
+        "url": "https://course.fast.ai/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Keras Code Examples - Hands-on Notebook Practice",
+        "url": "https://keras.io/examples/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "nlp-natural-language-processing",
+    "title": "Natural Language Processing",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "topic": [
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Learn how computers process, represent and interpret human language using traditional NLP techniques, embeddings and transformer models.",
+    "why_it_matters": "NLP helps businesses analyze customer reviews, player feedback, support tickets and other unstructured text at scale.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 4,
+    "practice": "1. Clean and tokenize 100 sample reviews. 2. Compare TF-IDF and sentence embeddings for finding similar reviews. 3. Build a sentiment classifier and evaluate it using precision, recall and F1-score.",
+    "learning_steps": [
+      "Prerequisites: Python, pandas, basic statistics, machine learning and introductory neural networks.",
+      "Understand common NLP tasks and the challenges of processing human language.",
+      "Learn regular expressions, tokenization, stop words, stemming and lemmatization.",
+      "Study bag of words, N-grams and TF-IDF.",
+      "Build text classification models using traditional machine learning.",
+      "Understand Word2Vec, GloVe and contextual embeddings.",
+      "Learn cosine similarity and semantic search.",
+      "Understand attention, self-attention and positional information.",
+      "Study encoder, decoder and encoder-decoder transformer architectures.",
+      "Use pretrained transformer models for sentiment analysis and named entity recognition.",
+      "Evaluate NLP models using accuracy, precision, recall, F1-score and error analysis."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - Natural Language Processing YouTube Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvZo7fp5kkIth6nRTeQQsjfX",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face - NLP and Transformer Models Course",
+        "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Sentence Transformers - Official Semantic Similarity Documentation",
+        "url": "https://sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "spaCy - Interactive NLP Course and Coding Exercises",
+        "url": "https://course.spacy.io/en/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "nlp-large-language-models",
+    "title": "Large Language Models",
+    "url": "https://huggingface.co/learn/smol-course/en/unit1/1",
+    "topic": [
+      "LLMs",
+      "NLP",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Study how large language models generate text, follow instructions and adapt to specialized tasks through prompting and fine-tuning.",
+    "why_it_matters": "LLMs can automate information extraction, summarize documents, assist analysts and improve productivity when their outputs are properly evaluated.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 4,
+    "practice": "1. Compare zero-shot and few-shot prompts on 30 labeled examples. 2. Format a small instruction dataset and experiment with LoRA fine-tuning if suitable hardware is available. 3. Build an evaluation suite measuring correctness, output format, latency and hallucinations.",
+    "learning_steps": [
+      "Prerequisites: Python, NLP fundamentals, embeddings, neural networks and transformer architectures.",
+      "Understand autoregressive language modeling and next-token prediction.",
+      "Learn tokenization, context windows and chat templates.",
+      "Understand base models and instruction-tuned models.",
+      "Explore zero-shot, one-shot and few-shot prompting.",
+      "Practice clear instructions, examples and structured output formats.",
+      "Understand temperature, top-p sampling and token limits.",
+      "Study supervised fine-tuning and instruction dataset preparation.",
+      "Learn parameter-efficient fine-tuning using LoRA and PEFT.",
+      "Understand the difference between prompting and changing model weights.",
+      "Evaluate models using task-specific metrics, benchmark datasets and human assessment.",
+      "Identify hallucinations, bias, privacy risks and limitations."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - Generative AI using LangChain YouTube Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face - Smol Course on Instruction Tuning",
+        "url": "https://huggingface.co/learn/smol-course/en/unit1/1",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Promptfoo - Official LLM Evaluation Quickstart",
+        "url": "https://www.promptfoo.dev/docs/getting-started/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face - Hands-On Fine-Tuning Exercises",
+        "url": "https://huggingface.co/learn/smol-course/en/unit1/4",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "nlp-generative-ai-fundamentals",
+    "title": "Generative AI",
+    "url": "https://huggingface.co/learn/diffusion-course/unit0/1",
+    "topic": [
+      "Generative AI",
+      "LLMs",
+      "Deep Learning",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Learn how generative models create new text and images, with an emphasis on transformer-based generation, diffusion models and responsible AI development.",
+    "why_it_matters": "Generative AI enables content prototyping, creative experimentation, synthetic data generation and automated drafting, while requiring careful quality and safety checks.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "stage": 4,
+    "practice": "1. Generate three versions of a product announcement from identical facts. 2. Generate original images using different prompts and random seeds. 3. Audit the generated content for factual errors, inappropriate content, bias and licensing concerns.",
+    "learning_steps": [
+      "Prerequisites: Python, basic deep learning, probability distributions, NLP and LLM fundamentals.",
+      "Understand the difference between discriminative and generative models.",
+      "Study autoregressive text generation.",
+      "Understand variational autoencoders and generative adversarial networks at a conceptual level.",
+      "Learn the forward noise addition and reverse denoising processes in diffusion models.",
+      "Understand latent diffusion and text-conditioned image generation.",
+      "Experiment with prompts, random seeds, guidance and inference steps.",
+      "Use pretrained models to generate original text and images.",
+      "Compare generated outputs for quality, diversity and relevance.",
+      "Understand synthetic data generation and validation.",
+      "Study copyright, consent, privacy, bias and responsible deployment.",
+      "Document model limitations and establish human approval before publishing generated content."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - Generative AI using LangChain YouTube Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face - Diffusion Models Course",
+        "url": "https://huggingface.co/learn/diffusion-course/unit0/1",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Microsoft - Using Generative AI Responsibly",
+        "url": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/03-using-generative-ai-responsibly/README.md",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face Spaces - Interactive AI Model Demos",
+        "url": "https://huggingface.co/spaces",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "app-experimentation-causal-inference",
+    "title": "Experimentation and Causal Inference for Product Analytics",
+    "url": null,
+    "topic": [
+      "Experimentation",
+      "A/B Testing",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Design trustworthy product experiments, estimate treatment effects and investigate causal questions using randomized and observational data.",
+    "why_it_matters": "Product analysts need to distinguish genuine feature impact from random variation, selection bias, seasonality and misleading correlations before recommending product changes.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 3,
+    "practice": "Task 1: Design a game onboarding experiment with primary and guardrail metrics, sample size and MDE. Task 2: Analyze the Cookie Cats experiment including SRM, retention lift and confidence intervals. Task 3: Estimate a simulated feature rollout effect using difference-in-differences and investigate the parallel trends assumption.",
+    "learning_steps": [
+      "Prerequisites: Probability, sampling distributions, confidence intervals, hypothesis testing, regression and pandas.",
+      "Understand correlation, causation, counterfactuals and treatment effects.",
+      "Define experiment hypotheses, randomization units and success metrics.",
+      "Calculate minimum detectable effect, statistical power and sample size before launch.",
+      "Perform A/A tests and sample ratio mismatch checks.",
+      "Estimate absolute and relative lift with confidence intervals.",
+      "Understand multiple testing, premature stopping and variance reduction using CUPED.",
+      "Learn causal graphs, confounding and adjustment variables.",
+      "Study matching, propensity scores and difference-in-differences.",
+      "Communicate results using practical significance, guardrails, assumptions and decision recommendations."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - Hypothesis Testing Part 1, DSMP 2023",
+        "url": "https://www.youtube.com/watch?v=S94mx6OL7kM",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Microsoft Research - Diagnosing Sample Ratio Mismatch in A/B Testing",
+        "url": "https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Causal Inference for the Brave and True - Python Handbook",
+        "url": "https://matheusfacure.github.io/python-causality-handbook/landing-page.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Kaggle Hands-On Practice - Mobile Games A/B Testing with Cookie Cats",
+        "url": "https://www.kaggle.com/code/ktakuma/mobile-games-a-b-testing-cookie-cats",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "app-time-series-forecasting",
+    "title": "Time Series Analysis and Forecasting",
+    "url": null,
+    "topic": [
+      "Time Series",
+      "Forecasting",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Analyze time-dependent observations and forecast future values with statistical models, machine learning and time-aware evaluation methods.",
+    "why_it_matters": "Forecasting helps product analysts estimate future active users, revenue, demand and operational requirements while accounting for uncertainty.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 3,
+    "practice": "Task 1: Decompose a daily activity series into trend and seasonality. Task 2: Compare seasonal naive, exponential smoothing and SARIMA forecasts. Task 3: Build a 30-day forecast dashboard with rolling backtests and prediction intervals.",
+    "learning_steps": [
+      "Prerequisites: Python, pandas datetime operations, regression, probability and basic statistics.",
+      "Learn time indexing, resampling, missing timestamps and frequency alignment.",
+      "Understand trend, seasonality, residuals and autocorrelation.",
+      "Explore stationarity, differencing, ACF, PACF and the ADF test.",
+      "Implement naive, seasonal naive and moving average baselines.",
+      "Learn exponential smoothing, ARIMA, SARIMA and SARIMAX.",
+      "Build machine learning forecasts using lag features and rolling statistics.",
+      "Evaluate models using chronological splits and rolling-origin backtesting.",
+      "Compare MAE, RMSE and other appropriate forecast metrics.",
+      "Estimate prediction intervals and monitor forecast errors over time."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - Introduction to Time Series Forecasting using Prophet",
+        "url": "https://www.youtube.com/watch?v=KpqgBYMERB4",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Forecasting: Principles and Practice, the Pythonic Way",
+        "url": "https://otexts.com/fpppy/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Statsmodels Official Documentation - Time Series Analysis",
+        "url": "https://www.statsmodels.org/stable/tsa.html",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Kaggle Learn - Time Series Course and Practice Exercises",
+        "url": "https://www.kaggle.com/learn/time-series",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "app-rag-fundamentals",
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "url": null,
+    "topic": [
+      "RAG",
+      "LLMs",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Learn to connect large language models with external documents using text chunking, embeddings, vector search, retrieval and context-aware generation.",
+    "why_it_matters": "RAG enables document-grounded question answering, knowledge assistants and customer support applications while reducing dependence on knowledge stored in model parameters.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 5,
+    "practice": "Task 1: Build a semantic search engine over 20 documents. Task 2: Create a PDF question-answering chatbot that returns source passages. Task 3: Compare different chunk sizes and retrieval strategies using 30 evaluation questions.",
+    "learning_steps": [
+      "Prerequisites: Python, basic NLP, cosine similarity, embeddings and LLM fundamentals.",
+      "Understand hallucinations, context windows and the motivation for RAG.",
+      "Learn document loading, text preprocessing and chunking strategies.",
+      "Generate and compare text embeddings using sentence-transformer models.",
+      "Store and retrieve embeddings using vector databases.",
+      "Combine retrieved context with prompts to generate grounded answers.",
+      "Explore hybrid search, metadata filtering, reranking and query reformulation.",
+      "Evaluate retrieval recall, answer correctness, groundedness, latency and cost.",
+      "Implement source attribution and abstention when evidence is insufficient."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - Generative AI using LangChain Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "LangChain Official Documentation - Retrieval-Augmented Generation",
+        "url": "https://docs.langchain.com/oss/python/deepagents/rag",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face AI Cookbook - Advanced RAG using LangChain",
+        "url": "https://huggingface.co/learn/cookbook/en/advanced_rag",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face Hands-On Practice - Build RAG with Hugging Face and Milvus",
+        "url": "https://huggingface.co/learn/cookbook/en/rag_with_hf_and_milvus",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "app-agentic-ai-fundamentals",
+    "title": "Agentic AI and AI Workflows",
+    "url": null,
+    "topic": [
+      "Agentic AI",
+      "LLMs",
+      "Python",
+      "RAG"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Build AI systems that use tools, maintain state, make controlled decisions and execute multi-step workflows to accomplish defined tasks.",
+    "why_it_matters": "Agents can assist with analytical research, reporting, data retrieval and repetitive workflows that require more than a single LLM response.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 5,
+    "practice": "Task 1: Create an agent with calculator and document-search tools. Task 2: Build a stateful workflow that validates a CSV and produces a summary. Task 3: Add human approval, execution limits and failure handling to an analytics agent.",
+    "learning_steps": [
+      "Prerequisites: Python functions, JSON, APIs, exception handling, LLM prompting and basic RAG.",
+      "Understand the differences between chatbots, deterministic workflows and agents.",
+      "Learn tool calling, structured outputs and tool input validation.",
+      "Implement a simple observation and action loop.",
+      "Represent workflows using state, nodes, edges and conditional routing.",
+      "Explore conversation memory, persistence and checkpointing.",
+      "Implement human approval for consequential actions.",
+      "Study agentic RAG and multi-agent delegation.",
+      "Evaluate task completion, tool selection, security, latency and execution cost."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - Agentic AI using LangGraph Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "LangGraph Official Documentation",
+        "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face AI Agents Course",
+        "url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "Hugging Face Agents Course - Hands-On Notebooks",
+        "url": "https://huggingface.co/agents-course/notebooks",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "id": "app-mlops-model-deployment",
+    "title": "MLOps and Model Deployment",
+    "url": null,
+    "topic": [
+      "MLOps",
+      "Python"
+    ],
+    "level": "Intermediate",
+    "type": "Learning path",
+    "description": "Learn how to transform machine learning notebooks into reproducible, deployable, testable and monitored applications.",
+    "why_it_matters": "A model creates sustained business value only when its predictions can be delivered reliably, monitored and updated as data changes.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "stage": 5,
+    "practice": "Task 1: Track five model training runs with MLflow. Task 2: Deploy a churn classification model locally using FastAPI and Docker. Task 3: Simulate feature drift and create a monitoring report with alert thresholds.",
+    "learning_steps": [
+      "Prerequisites: Python, Git, basic command-line usage, scikit-learn and model evaluation.",
+      "Convert notebooks into reusable training and inference scripts.",
+      "Learn experiment tracking, model artifacts and reproducibility with MLflow.",
+      "Build REST APIs using FastAPI and validate incoming prediction requests.",
+      "Containerize an inference service with Docker.",
+      "Understand batch prediction, online inference and streaming inference.",
+      "Implement unit tests, integration tests and automated deployment checks.",
+      "Monitor data quality, feature drift, prediction quality and service performance.",
+      "Design versioning, retraining and rollback procedures."
+    ],
+    "resources": [
+      {
+        "title": "CampusX - 100 Days of MLOps Playlist",
+        "url": "https://www.youtube.com/playlist?list=PLKnIA16_RmvaKHYjy5v0dJh8edeaEWb-b",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "MLflow Official Documentation - Experiment Tracking",
+        "url": "https://mlflow.org/docs/latest/ml/tracking/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "FastAPI Official Hands-On Tutorial",
+        "url": "https://fastapi.tiangolo.com/tutorial/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      },
+      {
+        "title": "DataTalksClub - MLOps Zoomcamp Exercises and Projects",
+        "url": "https://datatalksclub.github.io/docs/courses/mlops-zoomcamp/",
+        "verified": true,
+        "verified_on": "2026-12-20"
+      }
+    ]
+  }
+]

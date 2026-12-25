@@ -1,0 +1,113 @@
+[
+  {
+    "id": "pa-path",
+    "title": "Game product analytics learning path",
+    "url": "https://sqlbolt.com/",
+    "topic": [
+      "SQL",
+      "Retention",
+      "Funnels",
+      "KPI Design",
+      "Telemetry",
+      "Dashboards",
+      "Experimentation",
+      "Anomaly Detection",
+      "Forecasting"
+    ],
+    "level": "Beginner",
+    "type": "Learning path",
+    "description": "Use event telemetry to understand player journeys, engagement, monetization and product changes.",
+    "why_it_matters": "Prioritizes practical skills for a Product Analyst internship before more complex ML work.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "context": "A fictional free-to-play mobile game; use synthetic data only.",
+    "learning_steps": [
+      "Define DAU, retention, session length, payer conversion, ARPDAU and revenue precisely.",
+      "Practice SQL joins, window functions, timestamp handling and event deduplication.",
+      "Build mature cohorts and stepwise funnels.",
+      "Design an A/B test with primary metric, guardrails and sample-ratio checks.",
+      "Create a dashboard, investigate anomalies and forecast demand."
+    ],
+    "takeaway": "Start with a clear business question and a metric definition, then validate data before recommending a change."
+  },
+  {
+    "id": "pa-q-retention",
+    "title": "Practice: calculate D1 retention",
+    "url": null,
+    "topic": [
+      "Retention",
+      "Cohorts",
+      "SQL"
+    ],
+    "level": "Beginner",
+    "type": "Practice question",
+    "description": "A fictional game receives 100 installs on Monday. Thirty-five unique Monday installers open the game on Tuesday; five open twice.",
+    "why_it_matters": "Learn why retention uses unique eligible players rather than event counts.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "question": "What is D1 retention for Monday’s install cohort, and what should be the denominator?",
+    "answer": "D1 retention = 35 / 100 = 35%. Count each retained player once, even if they have multiple sessions. The denominator is all 100 eligible Monday installs. Use a consistent calendar-day or elapsed-time definition; wait until the entire cohort has had time to reach D1.",
+    "takeaway": "Use stable cohort membership, consistent time zones and distinct users."
+  },
+  {
+    "id": "pa-q-funnel",
+    "title": "Practice: onboarding funnel drop-off",
+    "url": null,
+    "topic": [
+      "Funnels",
+      "KPI Design"
+    ],
+    "level": "Beginner",
+    "type": "Practice question",
+    "description": "In one synthetic cohort, 1,000 players start onboarding, 800 finish the tutorial, 600 complete level 1, and 450 reach the shop. Assume each step is ordered and nested.",
+    "why_it_matters": "Identify the largest absolute and proportional drop before choosing an intervention.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "question": "Calculate step conversion rates and identify the largest proportional drop.",
+    "answer": "Tutorial completion = 800/1000 = 80%. Level 1 completion conditional on tutorial = 600/800 = 75%. Shop reach conditional on level 1 = 450/600 = 75%. The last two transitions tie for largest proportional drop (25%). The first two transitions tie for largest absolute drop (200 players). Overall conversion is 45%.",
+    "takeaway": "Investigate both tied transitions; confirm event instrumentation, platforms and acquisition mix."
+  },
+  {
+    "id": "pa-case-ab",
+    "title": "Case study: rewarded-ad placement",
+    "url": null,
+    "topic": [
+      "A/B Testing",
+      "Monetization",
+      "Experimentation"
+    ],
+    "level": "Intermediate",
+    "type": "Case study",
+    "description": "A randomized test includes 5,000 players per variant. D7 retention is 30% in control and 29% in treatment; ad revenue per eligible player rises from ₹10 to ₹11.",
+    "why_it_matters": "Practice weighing revenue uplift against retention guardrails instead of optimizing one metric blindly.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "question": "Would you ship the treatment immediately? Calculate absolute and relative changes and state the next checks.",
+    "answer": "D7 retention changes by −1 percentage point (−3.33% relative); ad revenue per eligible player increases ₹1 (+10% relative). Do not ship solely from these point estimates. Check allocation/SRM, exposure and telemetry, uncertainty for both effects, preregistered guardrail threshold, experiment duration and possible segmentation. Revenue means alone cannot establish significance without variance or player-level data.",
+    "takeaway": "A revenue lift must be evaluated alongside player experience, uncertainty and a prespecified decision rule."
+  },
+  {
+    "id": "pa-case-anomaly",
+    "title": "Case study: unexpected purchase spike",
+    "url": null,
+    "topic": [
+      "Telemetry",
+      "Anomaly Detection",
+      "SQL"
+    ],
+    "level": "Intermediate",
+    "type": "Case study",
+    "description": "Daily purchase revenue jumps 40% after a client release, while active users and store visits remain stable.",
+    "why_it_matters": "Strong analysts validate tracking before attributing changes to player behavior.",
+    "date_added": "2026-12-20",
+    "verified": false,
+    "verified_on": null,
+    "question": "How would you distinguish a real monetization shift from a data-quality issue?",
+    "answer": "First reconcile event counts and unique transaction IDs by client version and platform. Check duplicates, refund signs, transaction currency and conversion rates, timestamp shifts and ingestion delays. Compare revenue with independent payment totals if available. If tracking is consistent, inspect payer conversion, spend per payer and item mix. Quantify uncertainty, report possible causes and avoid declaring a causal effect from a before/after comparison alone.",
+    "takeaway": "Protect decisions with event-quality checks and independent reconciliation."
+  }
+]
