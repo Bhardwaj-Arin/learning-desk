@@ -1,22 +1,652 @@
 [
   {
-    "id": "news-human-oversight-ai-research",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "id": "rss-ebf483e09d0479babda8",
+    "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+    "url": "https://arxiv.org/abs/2612.39780",
     "topic": [
-      "Agentic AI",
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-eb32cfe74ca6c3709b81",
+    "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+    "url": "https://arxiv.org/abs/2612.39837",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-e84b1996c004d8968b5d",
+    "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+    "url": "https://arxiv.org/abs/2612.39826",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-e54dbea89503ff7654c2",
+    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+    "url": "https://arxiv.org/abs/2612.39836",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-ded1cc0e3065041e716a",
+    "title": "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features",
+    "url": "https://arxiv.org/abs/2612.39945",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39945v1 Announce Type: new Abstract: In this study, we examine whether topological features help distinguish trends, structural breaks, changes in volatility, and anomalies when…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-d516d9eb51de91c5644a",
+    "title": "Estimator-Aware Residual Transport Couplings for Multilevel MCMC",
+    "url": "https://arxiv.org/abs/2612.40816",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.40816v1 Announce Type: new Abstract: Multilevel Markov chain Monte Carlo (ML-MCMC) accelerates Bayesian inference across expensive likelihood hierarchies by coupling consecutive posteriors $\\pi_{\\ell-1}$ and…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-c66b90689c442e34a722",
+    "title": "Positive polynomials on the sphere: average-case degree bounds for sum-of-squares representations",
+    "url": "https://arxiv.org/abs/2612.39852",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39852v1 Announce Type: new Abstract: We propose a new probabilistic approach for studying sum-of-squares (SOS) representations of positive polynomials on the unit sphere. We…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-afe126638cd1421e32af",
+    "title": "Non-crossing prediction intervals with kernel sum-of-squares",
+    "url": "https://arxiv.org/abs/2612.40814",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.40814v1 Announce Type: new Abstract: Prediction intervals should cover the response at a desired level while remaining as narrow as possible. Existing approaches either…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-aa4ff44741a8b5e95e0e",
+    "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+    "url": "https://arxiv.org/abs/2612.39812",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-a586e1533a500c5f116e",
+    "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+    "url": "https://arxiv.org/abs/2612.39913",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-9a5f53fba671dd64e75a",
+    "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+    "url": "https://arxiv.org/abs/2612.39772",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-98cfedf6be9054c9c6dd",
+    "title": "A Mathematical Theory of Self-Transformation: Survival and Renewable Self-Revision in Physical Systems",
+    "url": "https://arxiv.org/abs/2612.40819",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.40819v1 Announce Type: new Abstract: A system can replace a vital component and keep working, yet exhaust the resources needed to replace it again.…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-9461bbf74bf35793ba88",
+    "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts",
+    "url": "https://arxiv.org/abs/2612.40461",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.40461v1 Announce Type: new Abstract: Conformal prediction provides distribution-free uncertainty quantification under exchangeability, but adapting to covariate shift introduces additional assumptions and e…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-865cc4549901d77548e4",
+    "title": "Score-Only Sampling with Squared-Logarithmic Query Complexity",
+    "url": "https://arxiv.org/abs/2612.40584",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.40584v1 Announce Type: new Abstract: We study sampling using estimates of the scores of Gaussian-smoothed data distributions, with mean-square error measured under the true…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-6d48ba90aaddc96f24f6",
+    "title": "Learning with Erasures",
+    "url": "https://arxiv.org/abs/2612.39885",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-50632f3cda693590bc9b",
+    "title": "Variance-Reduced Post-Training via Action-Level Behavior Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.40903",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.40903v1 Announce Type: new Abstract: Policy gradient methods may suffer from high variance, which limits their sample efficiency. Existing variance-reduction techniques largely focus on…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-414a4d63c284aeb3e4d7",
+    "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+    "url": "https://arxiv.org/abs/2612.39856",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-405f591d54739a67b0d5",
+    "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+    "url": "https://arxiv.org/abs/2612.39857",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-3ae13371e8b6e0f085e6",
+    "title": "Learning Instance-Specific Neural Decision Trees with Hypernetworks",
+    "url": "https://arxiv.org/abs/2612.39928",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39928v1 Announce Type: new Abstract: Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-351c15171009ca141ce3",
+    "title": "Safe Automated Research",
+    "url": "https://arxiv.org/abs/2612.39815",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-27cebed19ae09638cbff",
+    "title": "Scaling Laws of Machine Learning Conference Peer Review",
+    "url": "https://arxiv.org/abs/2612.39915",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39915v1 Announce Type: new Abstract: Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-13b21343b5422129f5cd",
+    "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+    "url": "https://arxiv.org/abs/2612.39832",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-103a5c2ae6f350b01743",
+    "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+    "url": "https://arxiv.org/abs/2612.39875",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations,…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-0058352346aaa50a10a1",
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "url": "https://arxiv.org/abs/2612.39824",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-25T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-7c825765ca7384c2b9af",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "topic": [
+      "AI Research",
       "Generative AI"
     ],
     "level": "All levels",
     "type": "Company research",
-    "description": "OpenAI’s research announcement on measuring human oversight in agent-mediated research.",
-    "why_it_matters": "Consider how review and human accountability can be measured in agent workflows.",
-    "date_added": "2026-12-20",
-    "verified": true,
-    "verified_on": "2026-12-20",
+    "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
     "source": "OpenAI",
-    "published_at": "2026-12-18T11:30:00Z",
-    "origin": "manual"
+    "published_at": "2026-12-23T00:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-4fab33da78714cc20d4d",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "OpenAI",
+    "published_at": "2026-12-23T00:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-485b3725f878d0a2ea3e",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "OpenAI",
+    "published_at": "2026-12-22T19:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-bcb138e2775990be6991",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "OpenAI",
+    "published_at": "2026-12-22T12:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-f0d10c2831494cc6f6ac",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "OpenAI",
+    "published_at": "2026-12-22T00:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-67626c11204e8ab4f9de",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-21T18:12:39Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-52890464b930b8e67fe1",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-21T17:08:49Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-f4ae65540302e79dac62",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and…",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Google AI",
+    "published_at": "2026-12-21T16:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-9935b53850acd7226995",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and…",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "OpenAI",
+    "published_at": "2026-12-21T14:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-446ffdd3202a17c57ae8",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "OpenAI",
+    "published_at": "2026-12-21T06:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-7686e777aa8296aa1571",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "OpenAI",
+    "published_at": "2026-12-21T05:44:00Z",
+    "origin": "rss"
   },
   {
     "id": "news-google-review-2026",
@@ -35,6 +665,25 @@
     "verified_on": "2026-12-20",
     "source": "Google AI",
     "published_at": "2026-12-18T16:00:00Z",
+    "origin": "manual"
+  },
+  {
+    "id": "news-human-oversight-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "topic": [
+      "Agentic AI",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "OpenAI’s research announcement on measuring human oversight in agent-mediated research.",
+    "why_it_matters": "Consider how review and human accountability can be measured in agent workflows.",
+    "date_added": "2026-12-20",
+    "verified": true,
+    "verified_on": "2026-12-20",
+    "source": "OpenAI",
+    "published_at": "2026-12-18T11:30:00Z",
     "origin": "manual"
   },
   {
@@ -57,6 +706,234 @@
     "origin": "manual"
   },
   {
+    "id": "rss-69748ed582278ac19b50",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-18T00:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-26040c66e29ca444920f",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-17T19:24:18Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-ee706ac258555a120e84",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-17T17:52:43Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-78f8c504bb7bc87e0a27",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Google AI",
+    "published_at": "2026-12-17T17:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-4b512fbdde871c84489d",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Google AI",
+    "published_at": "2026-12-17T17:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-9c77a1b5e0b6291529fc",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Google AI",
+    "published_at": "2026-12-17T14:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-995fb32450b59999efcb",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-17T00:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-41ca1e71c1d1023b9e2c",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-17T00:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-624afa75f327c5f9ad8d",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Google AI",
+    "published_at": "2026-12-16T16:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-b274f631b75044d1dbb7",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "topic": [
+      "Machine Learning",
+      "LLMs"
+    ],
+    "level": "All levels",
+    "type": "Technical blog",
+    "description": "Read this item from Hugging Face Blog.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Hugging Face Blog",
+    "published_at": "2026-12-16T12:20:44Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-a1bd67d3452098ef5127",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Google AI",
+    "published_at": "2026-12-15T18:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-a97f5886210b87424268",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "topic": [
+      "AI Research",
+      "Generative AI"
+    ],
+    "level": "All levels",
+    "type": "Company research",
+    "description": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "why_it_matters": "Read the original source and assess the evidence and relevance to your learning goals.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Google AI",
+    "published_at": "2026-12-15T17:30:00Z",
+    "origin": "rss"
+  },
+  {
     "id": "news-import-ai-484",
     "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
     "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
@@ -74,5 +951,131 @@
     "source": "Import AI",
     "published_at": "2026-12-07T14:02:45Z",
     "origin": "manual"
+  },
+  {
+    "id": "rss-d16abfb6f4b884a78020",
+    "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful…",
+    "why_it_matters": "Use this commentary to discover primary sources and compare perspectives.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Import AI",
+    "published_at": "2026-11-30T13:31:36Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-8fa568a49133382495eb",
+    "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
+    "url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize…",
+    "why_it_matters": "Use this commentary to discover primary sources and compare perspectives.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Import AI",
+    "published_at": "2026-11-23T14:11:17Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-1ac8bff4575188931495",
+    "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+    "url": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support…",
+    "why_it_matters": "Use this commentary to discover primary sources and compare perspectives.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Import AI",
+    "published_at": "2026-11-16T14:01:15Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-f212b578030fd2b661e3",
+    "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+    "url": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support…",
+    "why_it_matters": "Use this commentary to discover primary sources and compare perspectives.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Import AI",
+    "published_at": "2026-11-09T13:31:34Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-a7d06db3298395c6ac72",
+    "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+    "url": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support…",
+    "why_it_matters": "Use this commentary to discover primary sources and compare perspectives.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Import AI",
+    "published_at": "2026-11-02T14:30:54Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-e582ebff7b0ffb61d365",
+    "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+    "url": "https://jack-clark.net/2026/10/26/import-ai-478-math-for-alignment-programbench-and-mirendil-shows-what-rsi-means/",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support…",
+    "why_it_matters": "Use this commentary to discover primary sources and compare perspectives.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Import AI",
+    "published_at": "2026-10-26T12:31:52Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-41c8677062bd4e7af766",
+    "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
+    "url": "https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun/",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Newsletter",
+    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support…",
+    "why_it_matters": "Use this commentary to discover primary sources and compare perspectives.",
+    "date_added": "2026-12-25",
+    "verified": false,
+    "verified_on": null,
+    "source": "Import AI",
+    "published_at": "2026-10-19T12:31:37Z",
+    "origin": "rss"
   }
 ]
