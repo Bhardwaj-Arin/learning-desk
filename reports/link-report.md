@@ -1,11 +1,11 @@
 # Weekly link report
 
-Checked (UTC): 2026-12-25T17:33:25+00:00
+Checked (UTC): 2026-12-27T11:15:23+00:00
 
 - Unique URLs: 178
-- Working: 171
+- Working: 173
 - Broken (404/410): 0
-- Needs manual review: 7
+- Needs manual review: 5
 
 HTTP 403/429, timeouts, redirects that fail, and transient/server errors are not proof a link is permanently broken.
 This report does not modify content or toggle verified flags.
@@ -17,8 +17,6 @@ This report does not modify content or toggle verified flags.
 | REVIEW | https://powerbi.microsoft.com/ | HTTP 403 (blocked, restricted or temporary; check manually) | ai_tools.json[1].url |
 | REVIEW | https://www.datacamp.com/ | HTTP 403 (blocked, restricted or temporary; check manually) | ai_tools.json[15].url |
 | REVIEW | https://www.perplexity.ai/ | HTTP 403 (blocked, restricted or temporary; check manually) | ai_tools.json[6].url |
-| REVIEW | https://www.statsmodels.org/stable/tsa.html | &lt;urlopen error [Errno -3] Temporary failure in name resolution&gt; | topics.json[2].resources[0].url, topics.json[14].resources[2].url |
-| REVIEW | https://www.w3resource.com/python-exercises/pandas/index.php | &lt;urlopen error _ssl.c:1063: The handshake operation timed out&gt; | topics.json[5].resources[3].url |
 | OK | https://arxiv.org/abs/2612.39772 | HTTP 200 | news.json[10].url |
 | OK | https://arxiv.org/abs/2612.39780 | HTTP 200 | news.json[0].url |
 | OK | https://arxiv.org/abs/2612.39812 | HTTP 200 | news.json[8].url |
@@ -175,7 +173,9 @@ This report does not modify content or toggle verified flags.
 | OK | https://www.openintro.org/book/os/ | HTTP 200 | topics.json[1].url |
 | OK | https://www.postgresql.org/docs/current/tutorial-sql.html | HTTP 200 | topics.json[7].resources[1].url |
 | OK | https://www.promptfoo.dev/docs/getting-started/ | HTTP 200 | topics.json[11].resources[2].url |
+| OK | https://www.statsmodels.org/stable/tsa.html | HTTP 200 | topics.json[2].resources[0].url, topics.json[14].resources[2].url |
 | OK | https://www.stratascratch.com/ | HTTP 200 | ai_tools.json[17].url |
+| OK | https://www.w3resource.com/python-exercises/pandas/index.php | HTTP 200 | topics.json[5].resources[3].url |
 | OK | https://www.wolframalpha.com/ | HTTP 200 | ai_tools.json[18].url |
 | OK | https://www.youtube.com/playlist?list=PLKnIA16_RmvYNbPMB6ofVLRCcTPUAftdY | HTTP 200 | topics.json[6].resources[0].url |
 | OK | https://www.youtube.com/playlist?list=PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL | HTTP 200 | topics.json[16].resources[0].url |
