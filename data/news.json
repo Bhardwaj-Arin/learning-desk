@@ -1,5 +1,445 @@
 [
   {
+    "id": "rss-fe16f9f80245dff9bbec",
+    "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+    "url": "https://arxiv.org/abs/2612.48217",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.48217v1 Announce Type: new Abstract: Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-ecb0f8d6bd2ecd387396",
+    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2612.47304",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-ec8c87002bbe04bbb15f",
+    "title": "Rotary Transformers Recognize No New Regular Languages",
+    "url": "https://arxiv.org/abs/2612.47198",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47198v1 Announce Type: new Abstract: We prove that rotary position embeddings do not change the class of regular languages that a causal Transformer of…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-e83dc3f9967d5892ff35",
+    "title": "Sketched Influence Is Damped Influence Plus Sketch Noise: What Averaging Projections Can and Cannot Fix",
+    "url": "https://arxiv.org/abs/2612.47336",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47336v1 Announce Type: new Abstract: Training-data attribution methods such as TRAK, LoGra and TrackStar compress per-example gradients by random projection before inverting a curvature…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-e1200f4444a1e7d62fa8",
+    "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+    "url": "https://arxiv.org/abs/2612.47202",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-cf1a181885bbe0c4bdfa",
+    "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+    "url": "https://arxiv.org/abs/2612.47325",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47325v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) improves sampling efficiency, but how outcome supervision improves mathematical reasoning remains unclear. We…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-abec78468f4c03c4972b",
+    "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+    "url": "https://arxiv.org/abs/2612.47351",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-a4d0ae438385349a0134",
+    "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+    "url": "https://arxiv.org/abs/2612.47239",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformat…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-948e6a8ba07e9015cc9b",
+    "title": "Machine Studying",
+    "url": "https://arxiv.org/abs/2612.47254",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-84258dd1332733e2a940",
+    "title": "When Does Lower Variance Mean Fewer Ranking Reversals in Grouped Cross-Validation?",
+    "url": "https://arxiv.org/abs/2612.47677",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47677v1 Announce Type: new Abstract: How often does evaluating only some train-test splits reverse the result of an exhaustive comparison of two classifiers? We…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-7c0c6f3087882ce7a01b",
+    "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+    "url": "https://arxiv.org/abs/2612.47265",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-7029a97cd65240a5947f",
+    "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+    "url": "https://arxiv.org/abs/2612.47216",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-6ae4a9fae230ba62c2da",
+    "title": "Refit or Average? Joint and Separate Ridge Fits on the Same Randomly Grown Trees",
+    "url": "https://arxiv.org/abs/2612.48316",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.48316v1 Announce Type: new Abstract: Take K trees and all their nodes. One can fit the values of all nodes together, by a single…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-56754c85d34fe5ae64a6",
+    "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+    "url": "https://arxiv.org/abs/2612.47207",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-53aa3f10622e758ec924",
+    "title": "Adaptive Random Forests from Online Learning and Testing by Betting",
+    "url": "https://arxiv.org/abs/2612.48424",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.48424v1 Announce Type: new Abstract: Online tree ensembles, notably Adaptive Random Forests (ARF), are standard for learning from non-stationary streams, yet key design choices…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-44c7f2c662394730496c",
+    "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+    "url": "https://arxiv.org/abs/2612.47348",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-431d41f6d3e5404d7389",
+    "title": "Learning Constrained Transport Maps for Generative Models",
+    "url": "https://arxiv.org/abs/2612.47619",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47619v1 Announce Type: new Abstract: Pretrained generative models are often deployed under constraints that were absent from their training, such as new obstacles in…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-3806ac09753ff6417d14",
+    "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+    "url": "https://arxiv.org/abs/2612.47277",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-2bcb9840f14c5bd92e92",
+    "title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
+    "url": "https://arxiv.org/abs/2612.47272",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47272v1 Announce Type: new Abstract: Gradient flow on a deep linear network preserves the Gram differences between adjacent layers, called balances. We prove that…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-26cceb1f70dfdd252abd",
+    "title": "Certifying the Optimality of a Stopping Policy",
+    "url": "https://arxiv.org/abs/2612.47818",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47818v1 Announce Type: new Abstract: A language model proposes an answer. Should the system accept it, pay for another model or defer to a…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-2318f17d1e6821cf76dc",
+    "title": "One Slot for Delayed Expert Feedback: Calibrating Requests with Duration Signals",
+    "url": "https://arxiv.org/abs/2612.47656",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47656v1 Announce Type: new Abstract: A learner predicts every round but can wait for only one loss vector at a time. After each prediction,…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-22c368db7a4b67445da7",
+    "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+    "url": "https://arxiv.org/abs/2612.47284",
+    "topic": [
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47284v1 Announce Type: new Abstract: Typical LLM post-training algorithms operate $\\textit{on-policy}$, and can therefore be notoriously sample-inefficient on tasks beyond the LLM's capabilities. They…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.LG",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-18275816071e60555f8a",
+    "title": "Weighted Entropic Optimal Transport: iterative learning algorithm for data quality scoring",
+    "url": "https://arxiv.org/abs/2612.47394",
+    "topic": [
+      "Statistics",
+      "Machine Learning"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47394v1 Announce Type: new Abstract: In this paper, we introduce Weighted Entropic Optimal Transport (WEOT), which learns sample weights on the probability simplex by…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv stat.ML",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
+    "id": "rss-12e4d3d67fda9f62f72b",
+    "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+    "url": "https://arxiv.org/abs/2612.47203",
+    "topic": [
+      "AI Research"
+    ],
+    "level": "All levels",
+    "type": "Research preprint",
+    "description": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using…",
+    "why_it_matters": "Read the original paper for methods and evidence; a preprint may not be peer reviewed.",
+    "date_added": "2026-12-31",
+    "verified": false,
+    "verified_on": null,
+    "source": "arXiv cs.AI",
+    "published_at": "2026-12-31T05:00:00Z",
+    "origin": "rss"
+  },
+  {
     "id": "rss-ee194be26e9fffa398b6",
     "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
     "url": "https://arxiv.org/abs/2612.45601",
